@@ -6,13 +6,13 @@ A phone-first page for the latest videos and podcast episodes from Nick Fuentes,
 
 This project is a website. It needs a public address before your phone can open it from anywhere.
 
-1. Create the GitHub repository for this project, if it is not on GitHub yet.
-2. On GitHub, open the repository, then **Settings**, then **Pages**.
+1. Create a public GitHub repository named `five-shows` under `jedeacon90`, with no README of its own, and push this project to it.
+2. On GitHub, open [jedeacon90/five-shows](https://github.com/jedeacon90/five-shows), then **Settings**, then **Pages**.
 3. Under **Build and deployment**, set **Source** to **GitHub Actions**.
-4. Open the **Actions** tab. Choose **Publish**, then **Run workflow**.
+4. Open the **Actions** tab. Choose **Publish**, then **Run workflow**. The same workflow also runs on its own about every six hours.
 5. When the run finishes, the site address is:
 
-   `https://YOUR-GITHUB-NAME.github.io/YOUR-REPO-NAME/`
+   `https://jedeacon90.github.io/five-shows/`
 
    GitHub also shows the address on the workflow run.
 
