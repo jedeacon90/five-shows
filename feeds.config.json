@@ -1,0 +1,144 @@
+{
+  "_comment": "This is the only file you edit to change whose shows appear. Each feed is a public RSS/Atom address, or parser \"rumble-channel\" for a Rumble channel page. kind is \"video\" or \"podcast\". After editing, run: python3 scripts/fetch_feeds.py",
+  "people": [
+    {
+      "id": "fuentes",
+      "name": "Nick Fuentes",
+      "show": "America First",
+      "color": "#e2b15a",
+      "home": "https://rumble.com/c/nickjfuentes",
+      "note": "America First is on Rumble and Cozy.tv. Cozy has no public feed. Rumble's own RSS address is blocked by Cloudflare, so this app reads the public channel page. Fan podcast copies on rss.com and Podbean are offline.",
+      "feeds": [
+        {
+          "id": "fuentes-rumble",
+          "kind": "video",
+          "source": "Rumble",
+          "parser": "rumble-channel",
+          "url": "https://rumble.com/nickjfuentes",
+          "limit": 12
+        }
+      ]
+    },
+    {
+      "id": "kelly",
+      "name": "Megyn Kelly",
+      "show": "The Megyn Kelly Show",
+      "color": "#e07a8a",
+      "home": "https://www.youtube.com/@MegynKelly",
+      "note": "YouTube long-form uploads from the Megyn Kelly channel (Shorts are left out so the list stays the show) and The Megyn Kelly Show podcast.",
+      "feeds": [
+        {
+          "id": "kelly-youtube",
+          "kind": "video",
+          "source": "YouTube",
+          "parser": "feed",
+          "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFzJXNzqz6VMHSNInQt_7q6w",
+          "limit": 8
+        },
+        {
+          "id": "kelly-podcast",
+          "kind": "podcast",
+          "source": "The Megyn Kelly Show",
+          "parser": "feed",
+          "url": "https://feeds.simplecast.com/RV1USAfC",
+          "limit": 6
+        }
+      ]
+    },
+    {
+      "id": "jashinsky",
+      "name": "Emily Jashinsky",
+      "show": "After Party",
+      "color": "#5eb8b0",
+      "home": "https://www.youtube.com/@AfterPartyEmily",
+      "note": "After Party is her current MK Media show, on YouTube and as a podcast. She also hosts The Megyn Kelly Wrap-Up on SiriusXM. That show has no separate public RSS.",
+      "feeds": [
+        {
+          "id": "jashinsky-youtube",
+          "kind": "video",
+          "source": "YouTube",
+          "parser": "feed",
+          "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFRmdj5PSPuTWRtqzqGpMLKg",
+          "limit": 8
+        },
+        {
+          "id": "jashinsky-podcast",
+          "kind": "podcast",
+          "source": "After Party",
+          "parser": "feed",
+          "url": "https://feeds.simplecast.com/SBwa8H9v",
+          "limit": 6
+        }
+      ]
+    },
+    {
+      "id": "halperin",
+      "name": "Mark Halperin",
+      "show": "2WAY",
+      "color": "#7aa2e3",
+      "home": "https://2way.tv",
+      "note": "2WAY Tonight and The Morning Meeting are his current podcasts. The YouTube list is long-form uploads from the 2WAY channel. Clips from The Shortcut, a different 2WAY show, are left out.",
+      "feeds": [
+        {
+          "id": "halperin-youtube",
+          "kind": "video",
+          "source": "YouTube",
+          "parser": "feed",
+          "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFq7OKQb6_1tbA73oSloIiZQ",
+          "limit": 8,
+          "skipTitles": ["The Shortcut"]
+        },
+        {
+          "id": "halperin-tonight",
+          "kind": "podcast",
+          "source": "2WAY Tonight",
+          "parser": "feed",
+          "url": "https://feeds.megaphone.fm/2waytonight",
+          "limit": 5
+        },
+        {
+          "id": "halperin-morning",
+          "kind": "podcast",
+          "source": "The Morning Meeting",
+          "parser": "feed",
+          "url": "https://feeds.megaphone.fm/GEMINIMEDIA7465621435",
+          "limit": 5
+        }
+      ]
+    },
+    {
+      "id": "curry",
+      "name": "Adam Curry",
+      "show": "No Agenda",
+      "color": "#e0914a",
+      "home": "https://www.noagendashow.net",
+      "note": "No Agenda published its final episode on October 30, 2026. His current shows are Curry & The Keeper, with Tina Curry, and We Get To Do This, with Jimmy Pruitt. Podcasting 2.0's feed refuses downloads that don't use a Podcast Index API key.",
+      "feeds": [
+        {
+          "id": "curry-noagenda",
+          "kind": "podcast",
+          "source": "No Agenda",
+          "parser": "feed",
+          "url": "https://feeds.noagendaassets.com/noagenda.xml",
+          "limit": 4
+        },
+        {
+          "id": "curry-keeper",
+          "kind": "podcast",
+          "source": "Curry & The Keeper",
+          "parser": "feed",
+          "url": "https://feeds.fountain.fm/DjVscbSJe0mY5GP2xcKJ",
+          "limit": 4
+        },
+        {
+          "id": "curry-wgtdt",
+          "kind": "podcast",
+          "source": "We Get To Do This",
+          "parser": "feed",
+          "url": "https://media.rss.com/we-get-to-do-this/feed.xml",
+          "limit": 4
+        }
+      ]
+    }
+  ]
+}

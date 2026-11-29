@@ -1,0 +1,86 @@
+name: Publish
+
+on:
+  push:
+    branches: [main]
+  schedule:
+    # About every six hours. GitHub may start a scheduled run later than the clock time.
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the code
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Download the latest episodes
+        run: python3 scripts/fetch_feeds.py
+
+      - name: Save the updated list
+        continue-on-error: true
+        run: |
+          git config user.name "Five Shows"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/feed.json
+          if git diff --cached --quiet; then
+            echo "The show list did not change."
+          else
+            git commit -m "Update the show list"
+            git push
+          fi
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+
+      - name: Choose the site address prefix
+        id: base
+        run: |
+          NAME="${{ github.event.repository.name }}"
+          if [[ "$NAME" == *.github.io ]]; then
+            echo "path=" >> "$GITHUB_OUTPUT"
+          else
+            echo "path=/$NAME" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Install and build
+        env:
+          BASE_PATH: ${{ steps.base.outputs.path }}
+          NEXT_PUBLIC_BASE_PATH: ${{ steps.base.outputs.path }}
+        run: |
+          npm ci
+          npm run build
+
+      - name: Upload the site
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: out
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Publish to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
