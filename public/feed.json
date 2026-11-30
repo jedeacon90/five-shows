@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T18:58:44.756889+00:00",
+  "generatedAt": "2026-11-30T01:24:13.347396+00:00",
   "people": [
     {
       "id": "fuentes",
@@ -189,6 +189,26 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "3e9312abcc7c5111",
+      "feedId": "jashinsky-youtube",
+      "personId": "jashinsky",
+      "personName": "Emily Jashinsky",
+      "showName": "After Party",
+      "color": "#5eb8b0",
+      "kind": "video",
+      "source": "YouTube",
+      "title": "Boomer Conservatives Are IGNORANT On Serious Suffering",
+      "url": "https://www.youtube.com/watch?v=CM22aSGdTUY",
+      "audioUrl": null,
+      "videoFile": null,
+      "embedUrl": "https://www.youtube.com/embed/CM22aSGdTUY?playsinline=1",
+      "thumbnail": "https://i4.ytimg.com/vi/CM22aSGdTUY/hqdefault.jpg",
+      "publishedAt": "2026-11-29T21:00:25+00:00",
+      "durationSeconds": null,
+      "summary": "Emily Jashinsky examines the growing generational divide over housing, wages, and Social Security, arguing that the debate over whether Boomers had it easier is missing a much bigger problem. From declining friendships and marriage rates to the damaging influence of social media, she explains why younger Americans' struggles go far beyond economics. Full Show: https://www.youtube.com/watch?v=zj8auqKHwOQ LIKE &…",
+      "stale": false
+    },
     {
       "id": "ef29a030e5387c58",
       "feedId": "jashinsky-podcast",
@@ -1187,26 +1207,6 @@
       "publishedAt": "2026-11-20T17:00:00+00:00",
       "durationSeconds": 2069,
       "summary": null,
-      "stale": false
-    },
-    {
-      "id": "51d729d8dc5b84ec",
-      "feedId": "jashinsky-youtube",
-      "personId": "jashinsky",
-      "personName": "Emily Jashinsky",
-      "showName": "After Party",
-      "color": "#5eb8b0",
-      "kind": "video",
-      "source": "YouTube",
-      "title": "Mark Hemingway REVEALS the Ugly Truth About the Never Trump Movement",
-      "url": "https://www.youtube.com/watch?v=NCxutUWfbLQ",
-      "audioUrl": null,
-      "videoFile": null,
-      "embedUrl": "https://www.youtube.com/embed/NCxutUWfbLQ?playsinline=1",
-      "thumbnail": "https://i3.ytimg.com/vi/NCxutUWfbLQ/hqdefault.jpg",
-      "publishedAt": "2026-11-20T16:00:02+00:00",
-      "durationSeconds": null,
-      "summary": "Emily Jashinsky is joined by Mark Hemingway, senior writer at \"RealClearInvestigations,\" to discuss Sarah Longwell's viral admission that \"The Bulwark's\" Never Trumpers are now liberals. Drawing on his years working alongside the publication's founders at \"The Weekly Standard,\" Mark reveals behind-the-scenes turmoil and explains why he believes the Never Trump movement abandoned its conservative principles for…",
       "stale": false
     },
     {
