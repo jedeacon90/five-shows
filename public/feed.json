@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T01:30:43.290453+00:00",
+  "generatedAt": "2026-12-05T07:19:15.168898+00:00",
   "people": [
     {
       "id": "fuentes",
@@ -189,6 +189,26 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "b21472022a91463f",
+      "feedId": "kelly-youtube",
+      "personId": "kelly",
+      "personName": "Megyn Kelly",
+      "showName": "The Megyn Kelly Show",
+      "color": "#e07a8a",
+      "kind": "video",
+      "source": "YouTube",
+      "title": "Prince Harry and Meghan Markle NEW Strategy of Media Manipulation",
+      "url": "https://www.youtube.com/watch?v=0ZIVyD_uDNU",
+      "audioUrl": null,
+      "videoFile": null,
+      "embedUrl": "https://www.youtube.com/embed/0ZIVyD_uDNU?playsinline=1",
+      "thumbnail": "https://i1.ytimg.com/vi/0ZIVyD_uDNU/hqdefault.jpg",
+      "publishedAt": "2026-12-05T02:00:36+00:00",
+      "durationSeconds": null,
+      "summary": "Megyn Kelly is joined by Dan Wootton, host of \"Dan Wootton Outspoken,\" to discuss Prince Harry and Meghan Markle’s new strategy of media manipulation and collusion, the inside story of how they're working with media outlets to get better press, and more. LIKE & SUBSCRIBE for new videos everyday: https://bit.ly/3Aw93yw Watch full clips of The Megyn Kelly Show here: https://bit.ly/3xFXNxI Sign up for my 'American…",
+      "stale": false
+    },
     {
       "id": "03f84da60fdb96ce",
       "feedId": "halperin-tonight",
@@ -467,26 +487,6 @@
       "publishedAt": "2026-12-04T15:16:20+00:00",
       "durationSeconds": null,
       "summary": "Full episode: https://youtube.com/live/0SWbHrLz0Yg Join Mark Halperin, Larry O’Connor, and Kevin Walling for today’s live edition of The Morning Meeting, featuring analysis of the day’s biggest political stories, lively debate, and questions from members of the 2WAY community. The Morning Meeting is a live weekday political news program covering the latest developments in Washington, elections, campaigns, public…",
-      "stale": false
-    },
-    {
-      "id": "918bc4756a796e9e",
-      "feedId": "kelly-youtube",
-      "personId": "kelly",
-      "personName": "Megyn Kelly",
-      "showName": "The Megyn Kelly Show",
-      "color": "#e07a8a",
-      "kind": "video",
-      "source": "YouTube",
-      "title": "Jensen Huang POUNDED in DC, Fort Hood Killer’s Last-Ditch Appeal, MAHA Food Overhaul: AM Update 12/4",
-      "url": "https://www.youtube.com/watch?v=J82BoPGoZe8",
-      "audioUrl": null,
-      "videoFile": null,
-      "embedUrl": "https://www.youtube.com/embed/J82BoPGoZe8?playsinline=1",
-      "thumbnail": "https://i3.ytimg.com/vi/J82BoPGoZe8/hqdefault.jpg",
-      "publishedAt": "2026-12-04T10:30:04+00:00",
-      "durationSeconds": null,
-      "summary": "Nvidia CEO Jensen Huang faces intense bipartisan questioning on Capitol Hill over chip exports to China and his extramarital affairs, as Republican senators signal the investigation is far from over. Convicted Fort Hood killer Nidal Hasan asks the Supreme Court to block his execution in a last-minute appeal. The Trump administration proposes sweeping changes to school nutrition standards and unveils the first…",
       "stale": false
     },
     {
