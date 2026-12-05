@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T07:19:15.168898+00:00",
+  "generatedAt": "2026-12-05T13:09:54.767039+00:00",
   "people": [
     {
       "id": "fuentes",
@@ -189,6 +189,26 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "3c72391ec1012acc",
+      "feedId": "kelly-youtube",
+      "personId": "kelly",
+      "personName": "Megyn Kelly",
+      "showName": "The Megyn Kelly Show",
+      "color": "#e07a8a",
+      "kind": "video",
+      "source": "YouTube",
+      "title": "The Origin Story of the Meghan Markle GRIFT",
+      "url": "https://www.youtube.com/watch?v=g2QdJAcgUus",
+      "audioUrl": null,
+      "videoFile": null,
+      "embedUrl": "https://www.youtube.com/embed/g2QdJAcgUus?playsinline=1",
+      "thumbnail": "https://i4.ytimg.com/vi/g2QdJAcgUus/hqdefault.jpg",
+      "publishedAt": "2026-12-05T13:00:34+00:00",
+      "durationSeconds": null,
+      "summary": "Megyn Kelly is joined by Dan Wootton, host of \"Dan Wootton Outspoken,\" to discuss the origin story of Meghan Markle grift, how it's continuing to this day, and more. LIKE & SUBSCRIBE for new videos everyday: https://bit.ly/3Aw93yw Watch full clips of The Megyn Kelly Show here: https://bit.ly/3xFXNxI Sign up for my 'American News Minute' weekly email: https://www.megynkelly.com/subscribe/ Tune in live on SiriusXM…",
+      "stale": false
+    },
     {
       "id": "b21472022a91463f",
       "feedId": "kelly-youtube",
@@ -407,26 +427,6 @@
       "publishedAt": "2026-12-04T20:01:32+00:00",
       "durationSeconds": null,
       "summary": "Megyn Kelly discusses Taylor Swift’s childlike haircut, the rumors about her possible pregnancy, her playing the victim and the “v*gina card” in a ridiculous speech about women in entertainment, and more. LIKE & SUBSCRIBE for new videos everyday: https://bit.ly/3Aw93yw Watch full clips of The Megyn Kelly Show here: https://bit.ly/3xFXNxI Sign up for my 'American News Minute' weekly email:…",
-      "stale": false
-    },
-    {
-      "id": "33b20bc82a3c9dbe",
-      "feedId": "kelly-youtube",
-      "personId": "kelly",
-      "personName": "Megyn Kelly",
-      "showName": "The Megyn Kelly Show",
-      "color": "#e07a8a",
-      "kind": "video",
-      "source": "YouTube",
-      "title": "The TRUTH About Harry and Meghan Markle's Life in the UK Being Protected by Press and Government",
-      "url": "https://www.youtube.com/watch?v=8L5r0tqt0Lc",
-      "audioUrl": null,
-      "videoFile": null,
-      "embedUrl": "https://www.youtube.com/embed/8L5r0tqt0Lc?playsinline=1",
-      "thumbnail": "https://i1.ytimg.com/vi/8L5r0tqt0Lc/hqdefault.jpg",
-      "publishedAt": "2026-12-04T19:33:11+00:00",
-      "durationSeconds": null,
-      "summary": "Megyn Kelly is joined by Dan Wootton, host of \"Dan Wootton Outspoken,\" to discuss Prince Harry and Meghan Markle being protected by the British press and government, the truth about their life in the UK, why they want the UK to pay for their security, and more. LIKE & SUBSCRIBE for new videos everyday: https://bit.ly/3Aw93yw Watch full clips of The Megyn Kelly Show here: https://bit.ly/3xFXNxI Sign up for my…",
       "stale": false
     },
     {
