@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T13:04:41.052388+00:00",
+  "generatedAt": "2026-12-06T18:58:32.444127+00:00",
   "people": [
     {
       "id": "fuentes",
@@ -189,6 +189,26 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "870661436f794399",
+      "feedId": "halperin-youtube",
+      "personId": "halperin",
+      "personName": "Mark Halperin",
+      "showName": "2WAY",
+      "color": "#7aa2e3",
+      "kind": "video",
+      "source": "YouTube",
+      "title": "\"I Find It a Bit Strange\": JD Dragged for \"Acting Like a Pundit\" With Eyebrow-Raising Alabama Speech",
+      "url": "https://www.youtube.com/watch?v=YrkvtXMjEe0",
+      "audioUrl": null,
+      "videoFile": null,
+      "embedUrl": "https://www.youtube.com/embed/YrkvtXMjEe0?playsinline=1",
+      "thumbnail": "https://i2.ytimg.com/vi/YrkvtXMjEe0/hqdefault.jpg",
+      "publishedAt": "2026-12-06T14:00:34+00:00",
+      "durationSeconds": null,
+      "summary": "Full episode: https://youtube.com/live/9kzFATevE7Q Join Mark Halperin, Larry O’Connor, and Kevin Walling for today’s live edition of The Morning Meeting, featuring analysis of the day’s biggest political stories, lively debate, and questions from members of the 2WAY community. The Morning Meeting is a live weekday political news program covering the latest developments in Washington, elections, campaigns, public…",
+      "stale": false
+    },
     {
       "id": "89a7c646dcdce157",
       "feedId": "halperin-youtube",
@@ -627,26 +647,6 @@
       "publishedAt": "2026-12-04T01:00:33+00:00",
       "durationSeconds": null,
       "summary": "Full episode: https://youtube.com/live/dmSn5XuFVgA Join Mark Halperin, Larry O’Connor, and Kevin Walling for today’s live edition of The Morning Meeting, featuring analysis of the day’s biggest political stories, lively debate, and questions from members of the 2WAY community. The Morning Meeting is a live weekday political news program covering the latest developments in Washington, elections, campaigns, public…",
-      "stale": false
-    },
-    {
-      "id": "39202115e4c35d34",
-      "feedId": "halperin-youtube",
-      "personId": "halperin",
-      "personName": "Mark Halperin",
-      "showName": "2WAY",
-      "color": "#7aa2e3",
-      "kind": "video",
-      "source": "YouTube",
-      "title": "Mark Halperin on Huang: \"I Continue To Lean Into the Prospect That He Will Leave the Job\"",
-      "url": "https://www.youtube.com/watch?v=H_4vm16A4Tk",
-      "audioUrl": null,
-      "videoFile": null,
-      "embedUrl": "https://www.youtube.com/embed/H_4vm16A4Tk?playsinline=1",
-      "thumbnail": "https://i1.ytimg.com/vi/H_4vm16A4Tk/hqdefault.jpg",
-      "publishedAt": "2026-12-03T23:58:57+00:00",
-      "durationSeconds": null,
-      "summary": "Full episode: https://youtube.com/live/9kzFATevE7Q Join Mark Halperin, Larry O’Connor, and Kevin Walling for today’s live edition of The Morning Meeting, featuring analysis of the day’s biggest political stories, lively debate, and questions from members of the 2WAY community. The Morning Meeting is a live weekday political news program covering the latest developments in Washington, elections, campaigns, public…",
       "stale": false
     },
     {
