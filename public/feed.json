@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T18:58:32.444127+00:00",
+  "generatedAt": "2026-12-07T01:21:18.714074+00:00",
   "people": [
     {
       "id": "fuentes",
@@ -189,6 +189,26 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "023e7a34f3acffb7",
+      "feedId": "jashinsky-youtube",
+      "personId": "jashinsky",
+      "personName": "Emily Jashinsky",
+      "showName": "After Party",
+      "color": "#5eb8b0",
+      "kind": "video",
+      "source": "YouTube",
+      "title": "“Wild Horse Nine” Is the Best JFK Assassination Film in Years",
+      "url": "https://www.youtube.com/watch?v=wSwLQ15cmVg",
+      "audioUrl": null,
+      "videoFile": null,
+      "embedUrl": "https://www.youtube.com/embed/wSwLQ15cmVg?playsinline=1",
+      "thumbnail": "https://i4.ytimg.com/vi/wSwLQ15cmVg/hqdefault.jpg",
+      "publishedAt": "2026-12-06T21:00:26+00:00",
+      "durationSeconds": null,
+      "summary": "Emily Jashinsky reviews the new film “Wild Horse Nine,” starring John Malkovich and Sam Rockwell, and explores its fascinating connections to newly disclosed JFK assassination records. She explains why the film's nuanced portrayal of the CIA and the psychology of the Cold War sets it apart from other Hollywood productions. Full show: https://www.youtube.com/watch?v=w3Pe2ua-Bgw LIKE & SUBSCRIBE for new videos…",
+      "stale": false
+    },
     {
       "id": "870661436f794399",
       "feedId": "halperin-youtube",
@@ -1107,26 +1127,6 @@
       "publishedAt": "2026-12-01T21:00:23+00:00",
       "durationSeconds": null,
       "summary": "Emily Jashinsky is joined by Steve Krakauer, Executive Producer of “The Megyn Kelly Show” and “AM Update,” to discuss Cole Sprouse describing Alex Cooper's “Call Her Daddy” as “Joe Rogan for girls in the flyover states.” They break down why the comparison falls apart, the controversy surrounding Cooper's approach to podcasting, and whether her brand of feminism may be losing its cultural appeal. Full Show:…",
-      "stale": false
-    },
-    {
-      "id": "409310f9010c2574",
-      "feedId": "jashinsky-youtube",
-      "personId": "jashinsky",
-      "personName": "Emily Jashinsky",
-      "showName": "After Party",
-      "color": "#5eb8b0",
-      "kind": "video",
-      "source": "YouTube",
-      "title": "New Push for JD Vance to RESIGN?",
-      "url": "https://www.youtube.com/watch?v=jwTktNcoWnM",
-      "audioUrl": null,
-      "videoFile": null,
-      "embedUrl": "https://www.youtube.com/embed/jwTktNcoWnM?playsinline=1",
-      "thumbnail": "https://i3.ytimg.com/vi/jwTktNcoWnM/hqdefault.jpg",
-      "publishedAt": "2026-12-01T18:00:39+00:00",
-      "durationSeconds": null,
-      "summary": "Emily Jashinsky is joined by Steve Krakauer, Executive Producer of “The Megyn Kelly Show” and “AM Update” to discuss Scott Jennings' suggestion that JD Vance should resign if he wants to run for president, what's really behind the media's Vance vs. Rubio narrative, and why Steve believes a new “Never Vance” movement is emerging. They also examine how Trump's endorsement could shape the 2028 Republican primary,…",
       "stale": false
     },
     {
