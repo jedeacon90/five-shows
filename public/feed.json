@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T01:28:06.461196+00:00",
+  "generatedAt": "2026-12-09T07:55:03.809256+00:00",
   "people": [
     {
       "id": "fuentes",
@@ -64,10 +64,10 @@
       "kind": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFzJXNzqz6VMHSNInQt_7q6w",
       "parser": "feed",
-      "ok": true,
-      "stale": false,
+      "ok": false,
+      "stale": true,
       "itemCount": 8,
-      "error": null
+      "error": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFzJXNzqz6VMHSNInQt_7q6w. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti"
     },
     {
       "id": "kelly-podcast",
@@ -90,10 +90,10 @@
       "kind": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFRmdj5PSPuTWRtqzqGpMLKg",
       "parser": "feed",
-      "ok": true,
-      "stale": false,
+      "ok": false,
+      "stale": true,
       "itemCount": 8,
-      "error": null
+      "error": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFRmdj5PSPuTWRtqzqGpMLKg. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti"
     },
     {
       "id": "jashinsky-podcast",
@@ -116,10 +116,10 @@
       "kind": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFq7OKQb6_1tbA73oSloIiZQ",
       "parser": "feed",
-      "ok": true,
-      "stale": false,
+      "ok": false,
+      "stale": true,
       "itemCount": 8,
-      "error": null
+      "error": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFq7OKQb6_1tbA73oSloIiZQ. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti"
     },
     {
       "id": "halperin-tonight",
@@ -187,7 +187,29 @@
       "error": null
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "feedId": "kelly-youtube",
+      "personName": "Megyn Kelly",
+      "source": "YouTube",
+      "message": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFzJXNzqz6VMHSNInQt_7q6w. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti",
+      "keptPrevious": true
+    },
+    {
+      "feedId": "jashinsky-youtube",
+      "personName": "Emily Jashinsky",
+      "source": "YouTube",
+      "message": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFRmdj5PSPuTWRtqzqGpMLKg. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti",
+      "keptPrevious": true
+    },
+    {
+      "feedId": "halperin-youtube",
+      "personName": "Mark Halperin",
+      "source": "YouTube",
+      "message": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFq7OKQb6_1tbA73oSloIiZQ. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti",
+      "keptPrevious": true
+    }
+  ],
   "items": [
     {
       "id": "565e6876ca01d980",
@@ -198,14 +220,14 @@
       "color": "#e2b15a",
       "kind": "video",
       "source": "Rumble",
-      "title": "America First Ep. 1790",
+      "title": "ISRAEL DEFEATED??? AIPAC-Backed Section 219 REMOVED From NDAA | America First Ep. 1790",
       "url": "https://rumble.com/v7jlxrq-america-first-ep.-1790.html",
       "audioUrl": null,
       "videoFile": null,
       "embedUrl": "https://rumble.com/embed/v7jlxrq/",
-      "thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/6e/s8/1/8/4/n/0/84n0A.OvCc-small-America-First-Ep.-..jpg",
+      "thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/12/s8/1/2/0/q/m/20qmB.OvCc-small-ISRAEL-DEFEATED-AIPAC-Backe..jpg",
       "publishedAt": "2026-12-09T01:21:34+00:00",
-      "durationSeconds": 0,
+      "durationSeconds": 13798,
       "summary": null,
       "stale": false
     },
