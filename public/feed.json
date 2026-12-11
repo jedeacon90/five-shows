@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T01:45:18.750521+00:00",
+  "generatedAt": "2026-12-11T07:55:41.372557+00:00",
   "people": [
     {
       "id": "fuentes",
@@ -64,10 +64,10 @@
       "kind": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFzJXNzqz6VMHSNInQt_7q6w",
       "parser": "feed",
-      "ok": true,
-      "stale": false,
+      "ok": false,
+      "stale": true,
       "itemCount": 8,
-      "error": null
+      "error": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFzJXNzqz6VMHSNInQt_7q6w. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti"
     },
     {
       "id": "kelly-podcast",
@@ -90,10 +90,10 @@
       "kind": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFRmdj5PSPuTWRtqzqGpMLKg",
       "parser": "feed",
-      "ok": true,
-      "stale": false,
+      "ok": false,
+      "stale": true,
       "itemCount": 8,
-      "error": null
+      "error": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFRmdj5PSPuTWRtqzqGpMLKg. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti"
     },
     {
       "id": "jashinsky-podcast",
@@ -116,10 +116,10 @@
       "kind": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFq7OKQb6_1tbA73oSloIiZQ",
       "parser": "feed",
-      "ok": true,
-      "stale": false,
+      "ok": false,
+      "stale": true,
       "itemCount": 8,
-      "error": null
+      "error": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFq7OKQb6_1tbA73oSloIiZQ. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti"
     },
     {
       "id": "halperin-tonight",
@@ -187,8 +187,50 @@
       "error": null
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "feedId": "kelly-youtube",
+      "personName": "Megyn Kelly",
+      "source": "YouTube",
+      "message": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFzJXNzqz6VMHSNInQt_7q6w. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti",
+      "keptPrevious": true
+    },
+    {
+      "feedId": "jashinsky-youtube",
+      "personName": "Emily Jashinsky",
+      "source": "YouTube",
+      "message": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFRmdj5PSPuTWRtqzqGpMLKg. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti",
+      "keptPrevious": true
+    },
+    {
+      "feedId": "halperin-youtube",
+      "personName": "Mark Halperin",
+      "source": "YouTube",
+      "message": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFq7OKQb6_1tbA73oSloIiZQ. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti",
+      "keptPrevious": true
+    }
+  ],
   "items": [
+    {
+      "id": "2f79358c4ecd1d66",
+      "feedId": "fuentes-rumble",
+      "personId": "fuentes",
+      "personName": "Nick Fuentes",
+      "showName": "America First",
+      "color": "#e2b15a",
+      "kind": "video",
+      "source": "Rumble",
+      "title": "NETANYAHU FALLS??? Gadi Eisenkot Becomes New PM Of Israel | America First Ep. 1792",
+      "url": "https://rumble.com/v7jpy4i-america-first-ep.-1792.html",
+      "audioUrl": null,
+      "videoFile": null,
+      "embedUrl": "https://rumble.com/embed/v7jpy4i/",
+      "thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/95/s8/1/c/G/-/m/cG-mB.OvCc-small-NETANYAHU-FALLS-Gadi-Eisenk..jpg",
+      "publishedAt": "2026-12-11T02:03:11+00:00",
+      "durationSeconds": 14051,
+      "summary": null,
+      "stale": false
+    },
     {
       "id": "95f4fe59b3b51b4e",
       "feedId": "kelly-youtube",
@@ -1367,26 +1409,6 @@
       "publishedAt": "2026-12-02T21:30:00+00:00",
       "durationSeconds": 4549,
       "summary": "Emily Jashinsky breaks down the newly released USAID files and what they reveal about government efforts to combat so-called disinformation, and reviews the new film “Wild Horse Nine,” exploring its fascinating connections to the JFK assassination records. Then, Emily is joined by digital creator Brittany Xavier to discuss a major development in the MAHA movement, the growing generational divide over modern life,…",
-      "stale": false
-    },
-    {
-      "id": "72fb2b75da131463",
-      "feedId": "fuentes-rumble",
-      "personId": "fuentes",
-      "personName": "Nick Fuentes",
-      "showName": "America First",
-      "color": "#e2b15a",
-      "kind": "video",
-      "source": "Rumble",
-      "title": "Progressives FUME Over Schumer’s Re-Election",
-      "url": "https://rumble.com/v7j9my4-progressives-fume-over-schumers-re-election.html",
-      "audioUrl": null,
-      "videoFile": null,
-      "embedUrl": "https://rumble.com/embed/v7j9my4/",
-      "thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/73/s8/1/S/T/e/k/STekB.OvCc.1-small-Progressives-Fume-Over-Schu..jpg",
-      "publishedAt": "2026-12-02T17:00:00+00:00",
-      "durationSeconds": 2740,
-      "summary": null,
       "stale": false
     },
     {
