@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T13:45:38.144325+00:00",
+  "generatedAt": "2026-12-11T19:29:56.763916+00:00",
   "people": [
     {
       "id": "fuentes",
@@ -189,6 +189,46 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "1c805274f1df3d7b",
+      "feedId": "jashinsky-youtube",
+      "personId": "jashinsky",
+      "personName": "Emily Jashinsky",
+      "showName": "After Party",
+      "color": "#5eb8b0",
+      "kind": "video",
+      "source": "YouTube",
+      "title": "America's “Michelangelo” Explains What Machines Will NEVER Understand About Art",
+      "url": "https://www.youtube.com/watch?v=WDw8gj6kDbQ",
+      "audioUrl": null,
+      "videoFile": null,
+      "embedUrl": "https://www.youtube.com/embed/WDw8gj6kDbQ?playsinline=1",
+      "thumbnail": "https://i4.ytimg.com/vi/WDw8gj6kDbQ/hqdefault.jpg",
+      "publishedAt": "2026-12-11T17:00:11+00:00",
+      "durationSeconds": null,
+      "summary": "Emily Jashinsky is joined by master sculptor Sabin Howard and his wife, author and filmmaker Traci Slatton Howard, for a fascinating conversation about the rise of AI-generated art, including the bizarre videos from “GLUMLOT” that have gained traction on social media. Drawing on their own creative experiences, Sabin and Traci explore what we risk losing when technology replaces the human element in art and…",
+      "stale": false
+    },
+    {
+      "id": "71c585c1e2599180",
+      "feedId": "halperin-morning",
+      "personId": "halperin",
+      "personName": "Mark Halperin",
+      "showName": "2WAY",
+      "color": "#7aa2e3",
+      "kind": "podcast",
+      "source": "The Morning Meeting",
+      "title": "Will He Lose Trump? Jensen Huang Bombs Another Congressional Hearing",
+      "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/claritaspod.com/measure/prfx.byspotify.com/e/mgln.ai/e/796/traffic.megaphone.fm/GEMINIMEDIA4550451331.mp3",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/claritaspod.com/measure/prfx.byspotify.com/e/mgln.ai/e/796/traffic.megaphone.fm/GEMINIMEDIA4550451331.mp3",
+      "videoFile": null,
+      "embedUrl": null,
+      "thumbnail": "https://megaphone-images.spotifycdn.com/podcasts/8d41dae6-663f-11f0-bfdf-5335715b6250/image/2cf1e93d655ab7a0dfd22d68fde566fd.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "publishedAt": "2026-12-11T15:08:00+00:00",
+      "durationSeconds": 3721,
+      "summary": "FRIDAY, 12/11/2026 Topics: The end of the world (?) Nvidia. China. Israel. Lame duckery. Vance and Rubio. Joe Biden. Winners and losers of the week and what to look for this weekend. Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "stale": false
+    },
     {
       "id": "0f30cf3329c5d1b5",
       "feedId": "kelly-youtube",
@@ -1010,26 +1050,6 @@
       "stale": false
     },
     {
-      "id": "d75f46846d9cb342",
-      "feedId": "jashinsky-youtube",
-      "personId": "jashinsky",
-      "personName": "Emily Jashinsky",
-      "showName": "After Party",
-      "color": "#5eb8b0",
-      "kind": "video",
-      "source": "YouTube",
-      "title": "Men Are OBSESSED With a Video Game Girlfriend…Leaving Women FUMING",
-      "url": "https://www.youtube.com/watch?v=nddEwBHaBnQ",
-      "audioUrl": null,
-      "videoFile": null,
-      "embedUrl": "https://www.youtube.com/embed/nddEwBHaBnQ?playsinline=1",
-      "thumbnail": "https://i3.ytimg.com/vi/nddEwBHaBnQ/hqdefault.jpg",
-      "publishedAt": "2026-12-08T21:00:15+00:00",
-      "durationSeconds": null,
-      "summary": "Emily Jashinsky is joined by “Breaking Points” Executive Producer Griffin Davis to break down the phenomenon of “GTA widows,” as women complain about their partners' obsession with a female character in “Grand Theft Auto VI.” The online debate surrounding the game raises broader questions about modern relationships between men and women and whether we're beginning to see a backlash against technology's dominance…",
-      "stale": false
-    },
-    {
       "id": "91ba0b665c88bfbc",
       "feedId": "kelly-podcast",
       "personId": "kelly",
@@ -1267,26 +1287,6 @@
       "publishedAt": "2026-12-04T16:49:32+00:00",
       "durationSeconds": 2360,
       "summary": null,
-      "stale": false
-    },
-    {
-      "id": "cef9b8283ec4f468",
-      "feedId": "halperin-morning",
-      "personId": "halperin",
-      "personName": "Mark Halperin",
-      "showName": "2WAY",
-      "color": "#7aa2e3",
-      "kind": "podcast",
-      "source": "The Morning Meeting",
-      "title": "Jensen Huang Twists in the Wind After “Catastrophic” Senate Hearing: Trump Creates Some Distance",
-      "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/claritaspod.com/measure/prfx.byspotify.com/e/mgln.ai/e/796/traffic.megaphone.fm/GEMINIMEDIA6060514978.mp3",
-      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/claritaspod.com/measure/prfx.byspotify.com/e/mgln.ai/e/796/traffic.megaphone.fm/GEMINIMEDIA6060514978.mp3",
-      "videoFile": null,
-      "embedUrl": null,
-      "thumbnail": "https://megaphone-images.spotifycdn.com/podcasts/8d41dae6-663f-11f0-bfdf-5335715b6250/image/2cf1e93d655ab7a0dfd22d68fde566fd.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-      "publishedAt": "2026-12-04T15:26:00+00:00",
-      "durationSeconds": 3795,
-      "summary": "FRIDAY, 12/04/2026 TODAY'S TOPIC'S: Nvidia. Trump’s Friday trip. AI versus SI. Ukraine-Russia. Schumer and Jeffries. Republican post-mortem. AOC email. Kushner suit. Winners and losers of the week and what to look for this weekend. Learn more about your ad choices. Visit megaphone.fm/adchoices",
       "stale": false
     },
     {
