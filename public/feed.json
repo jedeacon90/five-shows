@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T13:25:55.284755+00:00",
+  "generatedAt": "2026-12-12T19:18:27.708101+00:00",
   "people": [
     {
       "id": "fuentes",
@@ -189,6 +189,26 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "af88bf583ee0851c",
+      "feedId": "halperin-youtube",
+      "personId": "halperin",
+      "personName": "Mark Halperin",
+      "showName": "2WAY",
+      "color": "#7aa2e3",
+      "kind": "video",
+      "source": "YouTube",
+      "title": "Mark Halperin on Shapiro: \"I Actually Think He’s the Most Likely Next President\" But He's Not Tested",
+      "url": "https://www.youtube.com/watch?v=jjrZ-9AP1gE",
+      "audioUrl": null,
+      "videoFile": null,
+      "embedUrl": "https://www.youtube.com/embed/jjrZ-9AP1gE?playsinline=1",
+      "thumbnail": "https://i3.ytimg.com/vi/jjrZ-9AP1gE/hqdefault.jpg",
+      "publishedAt": "2026-12-12T19:14:23+00:00",
+      "durationSeconds": null,
+      "summary": "Full episode: https://youtube.com/live/ijbCyHRD2qw Join Mark Halperin, Larry O’Connor, and Kevin Walling for today’s live edition of The Morning Meeting, featuring analysis of the day’s biggest political stories, lively debate, and questions from members of the 2WAY community. The Morning Meeting is a live weekday political news program covering the latest developments in Washington, elections, campaigns, public…",
+      "stale": false
+    },
     {
       "id": "15e32ab73ea0d179",
       "feedId": "kelly-youtube",
@@ -827,26 +847,6 @@
       "publishedAt": "2026-12-10T10:30:00+00:00",
       "durationSeconds": 1058,
       "summary": "The Supreme Court hears arguments over President Trump’s policy of deporting migrants to countries other than their own, weighing the administration’s authority against migrants’ due process rights. A New York Times investigation identifies dozens of apparently missing Epstein files, raising questions about the Justice Department’s compliance with federal transparency requirements. Newly public court documents…",
-      "stale": false
-    },
-    {
-      "id": "ec4e5c10a01a9c66",
-      "feedId": "halperin-youtube",
-      "personId": "halperin",
-      "personName": "Mark Halperin",
-      "showName": "2WAY",
-      "color": "#7aa2e3",
-      "kind": "video",
-      "source": "YouTube",
-      "title": "\"Ron DeSantis Is Not GoingTo Win Unless He Proves He Learned Lessons From 2024\": 2028 Preview",
-      "url": "https://www.youtube.com/watch?v=sg8zUEFleEY",
-      "audioUrl": null,
-      "videoFile": null,
-      "embedUrl": "https://www.youtube.com/embed/sg8zUEFleEY?playsinline=1",
-      "thumbnail": "https://i4.ytimg.com/vi/sg8zUEFleEY/hqdefault.jpg",
-      "publishedAt": "2026-12-10T03:30:17+00:00",
-      "durationSeconds": null,
-      "summary": "Full episode: https://youtube.com/live/foBror2Iu6s Join Mark Halperin, Larry O’Connor, and Kevin Walling for today’s live edition of The Morning Meeting, featuring analysis of the day’s biggest political stories, lively debate, and questions from members of the 2WAY community. The Morning Meeting is a live weekday political news program covering the latest developments in Washington, elections, campaigns, public…",
       "stale": false
     },
     {
