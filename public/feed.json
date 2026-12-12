@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T07:41:09.841114+00:00",
+  "generatedAt": "2026-12-12T13:25:55.284755+00:00",
   "people": [
     {
       "id": "fuentes",
@@ -64,10 +64,10 @@
       "kind": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFzJXNzqz6VMHSNInQt_7q6w",
       "parser": "feed",
-      "ok": false,
-      "stale": true,
+      "ok": true,
+      "stale": false,
       "itemCount": 8,
-      "error": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFzJXNzqz6VMHSNInQt_7q6w. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti"
+      "error": null
     },
     {
       "id": "kelly-podcast",
@@ -90,10 +90,10 @@
       "kind": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFRmdj5PSPuTWRtqzqGpMLKg",
       "parser": "feed",
-      "ok": false,
-      "stale": true,
+      "ok": true,
+      "stale": false,
       "itemCount": 8,
-      "error": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFRmdj5PSPuTWRtqzqGpMLKg. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti"
+      "error": null
     },
     {
       "id": "jashinsky-podcast",
@@ -116,10 +116,10 @@
       "kind": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFq7OKQb6_1tbA73oSloIiZQ",
       "parser": "feed",
-      "ok": false,
-      "stale": true,
+      "ok": true,
+      "stale": false,
       "itemCount": 8,
-      "error": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFq7OKQb6_1tbA73oSloIiZQ. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti"
+      "error": null
     },
     {
       "id": "halperin-tonight",
@@ -187,30 +187,48 @@
       "error": null
     }
   ],
-  "errors": [
-    {
-      "feedId": "kelly-youtube",
-      "personName": "Megyn Kelly",
-      "source": "YouTube",
-      "message": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFzJXNzqz6VMHSNInQt_7q6w. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti",
-      "keptPrevious": true
-    },
-    {
-      "feedId": "jashinsky-youtube",
-      "personName": "Emily Jashinsky",
-      "source": "YouTube",
-      "message": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFRmdj5PSPuTWRtqzqGpMLKg. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti",
-      "keptPrevious": true
-    },
-    {
-      "feedId": "halperin-youtube",
-      "personName": "Mark Halperin",
-      "source": "YouTube",
-      "message": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFq7OKQb6_1tbA73oSloIiZQ. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti",
-      "keptPrevious": true
-    }
-  ],
+  "errors": [],
   "items": [
+    {
+      "id": "15e32ab73ea0d179",
+      "feedId": "kelly-youtube",
+      "personId": "kelly",
+      "personName": "Megyn Kelly",
+      "showName": "The Megyn Kelly Show",
+      "color": "#e07a8a",
+      "kind": "video",
+      "source": "YouTube",
+      "title": "The BIZARRE Billy Baldwin - Chynna Phillips Marriage",
+      "url": "https://www.youtube.com/watch?v=9O8_xQ2kBWs",
+      "audioUrl": null,
+      "videoFile": null,
+      "embedUrl": "https://www.youtube.com/embed/9O8_xQ2kBWs?playsinline=1",
+      "thumbnail": "https://i2.ytimg.com/vi/9O8_xQ2kBWs/hqdefault.jpg",
+      "publishedAt": "2026-12-12T13:00:39+00:00",
+      "durationSeconds": null,
+      "summary": "Megyn Kelly is joined by Maureen Callahan, host of \"The Nerve,\" to discuss Billy Baldwin’s revealing the strange beginning to his marriage with Chynna Phillips, their very unique arrangement now, the truth about Alec Baldwin, and more. LIKE & SUBSCRIBE for new videos everyday: https://bit.ly/3Aw93yw Watch full clips of The Megyn Kelly Show here: https://bit.ly/3xFXNxI Sign up for my 'American News Minute' weekly…",
+      "stale": false
+    },
+    {
+      "id": "c2f1c7623f117d76",
+      "feedId": "kelly-youtube",
+      "personId": "kelly",
+      "personName": "Megyn Kelly",
+      "showName": "The Megyn Kelly Show",
+      "color": "#e07a8a",
+      "kind": "video",
+      "source": "YouTube",
+      "title": "Nicky Hilton's CAREFULLY Crafted Apology Over Her Lobster Salad Comment",
+      "url": "https://www.youtube.com/watch?v=g6XaAzAzxt4",
+      "audioUrl": null,
+      "videoFile": null,
+      "embedUrl": "https://www.youtube.com/embed/g6XaAzAzxt4?playsinline=1",
+      "thumbnail": "https://i4.ytimg.com/vi/g6XaAzAzxt4/hqdefault.jpg",
+      "publishedAt": "2026-12-12T02:00:34+00:00",
+      "durationSeconds": null,
+      "summary": "Megyn Kelly is joined by Maureen Callahan, host of \"The Nerve,\" to discuss Nicky Hilton's carefully crafted apology over her comments about her nanny's lobster salad order, the truth about manners and etiquette, and more. LIKE & SUBSCRIBE for new videos everyday: https://bit.ly/3Aw93yw Watch full clips of The Megyn Kelly Show here: https://bit.ly/3xFXNxI Sign up for my 'American News Minute' weekly email:…",
+      "stale": false
+    },
     {
       "id": "5fbbdec9bbe9294e",
       "feedId": "halperin-tonight",
@@ -432,26 +450,6 @@
       "stale": false
     },
     {
-      "id": "a78c0682917bc528",
-      "feedId": "kelly-youtube",
-      "personId": "kelly",
-      "personName": "Megyn Kelly",
-      "showName": "The Megyn Kelly Show",
-      "color": "#e07a8a",
-      "kind": "video",
-      "source": "YouTube",
-      "title": "The WORST Moments From Michelle Obama's Interview with J.Lo",
-      "url": "https://www.youtube.com/watch?v=2m03-gkLZ4A",
-      "audioUrl": null,
-      "videoFile": null,
-      "embedUrl": "https://www.youtube.com/embed/2m03-gkLZ4A?playsinline=1",
-      "thumbnail": "https://i3.ytimg.com/vi/2m03-gkLZ4A/hqdefault.jpg",
-      "publishedAt": "2026-12-11T19:37:01+00:00",
-      "durationSeconds": null,
-      "summary": "Megyn Kelly is joined by Maureen Callahan, host of \"The Nerve,\" to discuss J.Lo’s ridiculous interview with Michelle Obama, their constant focus on themselves, their negativity toward marriage and parenting, and more. LIKE & SUBSCRIBE for new videos everyday: https://bit.ly/3Aw93yw Watch full clips of The Megyn Kelly Show here: https://bit.ly/3xFXNxI Sign up for my 'American News Minute' weekly email:…",
-      "stale": false
-    },
-    {
       "id": "f833f2fe41519857",
       "feedId": "fuentes-rumble",
       "personId": "fuentes",
@@ -509,26 +507,6 @@
       "publishedAt": "2026-12-11T15:08:00+00:00",
       "durationSeconds": 3721,
       "summary": "FRIDAY, 12/11/2026 Topics: The end of the world (?) Nvidia. China. Israel. Lame duckery. Vance and Rubio. Joe Biden. Winners and losers of the week and what to look for this weekend. Learn more about your ad choices. Visit megaphone.fm/adchoices",
-      "stale": false
-    },
-    {
-      "id": "0f30cf3329c5d1b5",
-      "feedId": "kelly-youtube",
-      "personId": "kelly",
-      "personName": "Megyn Kelly",
-      "showName": "The Megyn Kelly Show",
-      "color": "#e07a8a",
-      "kind": "video",
-      "source": "YouTube",
-      "title": "Mangione Murder Trial Moves Forward, Amodei Named Time POY, Dangers of AI Toys: AM Update 12/11",
-      "url": "https://www.youtube.com/watch?v=at4hBlJVhjc",
-      "audioUrl": null,
-      "videoFile": null,
-      "embedUrl": "https://www.youtube.com/embed/at4hBlJVhjc?playsinline=1",
-      "thumbnail": "https://i2.ytimg.com/vi/at4hBlJVhjc/hqdefault.jpg",
-      "publishedAt": "2026-12-11T10:30:29+00:00",
-      "durationSeconds": null,
-      "summary": "A New York judge clears the way for Luigi Mangione’s state murder trial, rejecting his attorneys’ argument that the prosecution violates New York’s double jeopardy statute. The Trump administration strips the American Bar Association of its federal recognition as a law school accreditor following years of conservative accusations of political bias - Article III Project founder Mike Davis weighs in. Time magazine…",
       "stale": false
     },
     {
