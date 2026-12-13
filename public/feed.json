@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T13:29:54.326763+00:00",
+  "generatedAt": "2026-12-13T19:17:41.370353+00:00",
   "people": [
     {
       "id": "fuentes",
@@ -189,6 +189,26 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "0900e5300a853aeb",
+      "feedId": "kelly-youtube",
+      "personId": "kelly",
+      "personName": "Megyn Kelly",
+      "showName": "The Megyn Kelly Show",
+      "color": "#e07a8a",
+      "kind": "video",
+      "source": "YouTube",
+      "title": "\"A Second Look\": Three JD Vance Appearances on The Megyn Kelly Show Over the Past Two Years",
+      "url": "https://www.youtube.com/watch?v=pEfD69LLkR0",
+      "audioUrl": null,
+      "videoFile": null,
+      "embedUrl": "https://www.youtube.com/embed/pEfD69LLkR0?playsinline=1",
+      "thumbnail": "https://i1.ytimg.com/vi/pEfD69LLkR0/hqdefault.jpg",
+      "publishedAt": "2026-12-13T17:00:07+00:00",
+      "durationSeconds": null,
+      "summary": "In today's edition of \"A Second Look,\" Megyn Kelly looks back at three of JD Vance's appearances on The Megyn Kelly Show, first in August 2024 when he was just named the VP nominee, then two from 2026 at the White House and live at SiriusXM. LIKE & SUBSCRIBE for new videos everyday: https://bit.ly/3Aw93yw Watch full clips of The Megyn Kelly Show here: https://bit.ly/3xFXNxI Sign up for my 'American News Minute'…",
+      "stale": false
+    },
     {
       "id": "1a864e0f18d1ce14",
       "feedId": "kelly-podcast",
@@ -487,26 +507,6 @@
       "publishedAt": "2026-12-11T19:55:17+00:00",
       "durationSeconds": null,
       "summary": "Megyn Kelly is joined by Maureen Callahan, host of \"The Nerve,\" to discuss Meghan Markle and Prince Harry’s constant need for attention, the delusional media enablers and totally fake new positive media bump for Meghan, and more. LIKE & SUBSCRIBE for new videos everyday: https://bit.ly/3Aw93yw Watch full clips of The Megyn Kelly Show here: https://bit.ly/3xFXNxI Sign up for my 'American News Minute' weekly email:…",
-      "stale": false
-    },
-    {
-      "id": "4fc1107b85ebb42f",
-      "feedId": "kelly-youtube",
-      "personId": "kelly",
-      "personName": "Megyn Kelly",
-      "showName": "The Megyn Kelly Show",
-      "color": "#e07a8a",
-      "kind": "video",
-      "source": "YouTube",
-      "title": "Is Taylor Swift Stoking a Pregnancy News Cycle to DISTRACT From Vanity Fair Hit Piece?",
-      "url": "https://www.youtube.com/watch?v=8Aw8ZtVM_nQ",
-      "audioUrl": null,
-      "videoFile": null,
-      "embedUrl": "https://www.youtube.com/embed/8Aw8ZtVM_nQ?playsinline=1",
-      "thumbnail": "https://i1.ytimg.com/vi/8Aw8ZtVM_nQ/hqdefault.jpg",
-      "publishedAt": "2026-12-11T19:53:45+00:00",
-      "durationSeconds": null,
-      "summary": "Megyn Kelly is joined by Maureen Callahan, host of \"The Nerve,\" to discuss whether Taylor Swift is pushing the rumors of her possible pregnancy, whether this is all to distract from the Vanity Fair hit piece on her, if Blake Lively was a voice in the Vanity Fair article, and more. LIKE & SUBSCRIBE for new videos everyday: https://bit.ly/3Aw93yw Watch full clips of The Megyn Kelly Show here: https://bit.ly/3xFXNxI…",
       "stale": false
     },
     {
