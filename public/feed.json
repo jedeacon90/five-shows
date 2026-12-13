@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T19:18:27.708101+00:00",
+  "generatedAt": "2026-12-13T01:50:18.139761+00:00",
   "people": [
     {
       "id": "fuentes",
@@ -189,6 +189,26 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "3785c182556dbc11",
+      "feedId": "halperin-youtube",
+      "personId": "halperin",
+      "personName": "Mark Halperin",
+      "showName": "2WAY",
+      "color": "#7aa2e3",
+      "kind": "video",
+      "source": "YouTube",
+      "title": "\"Sarah's Quite Formidable\": Could Huckabee Sanders Leapfrog Vance and Rubio?",
+      "url": "https://www.youtube.com/watch?v=pLEKWU28k5U",
+      "audioUrl": null,
+      "videoFile": null,
+      "embedUrl": "https://www.youtube.com/embed/pLEKWU28k5U?playsinline=1",
+      "thumbnail": "https://i1.ytimg.com/vi/pLEKWU28k5U/hqdefault.jpg",
+      "publishedAt": "2026-12-12T20:15:17+00:00",
+      "durationSeconds": null,
+      "summary": "Full episode: https://youtube.com/live/ijbCyHRD2qw Join Mark Halperin, Larry O’Connor, and Kevin Walling for today’s live edition of The Morning Meeting, featuring analysis of the day’s biggest political stories, lively debate, and questions from members of the 2WAY community. The Morning Meeting is a live weekday political news program covering the latest developments in Washington, elections, campaigns, public…",
+      "stale": false
+    },
     {
       "id": "af88bf583ee0851c",
       "feedId": "halperin-youtube",
@@ -807,26 +827,6 @@
       "publishedAt": "2026-12-10T15:08:09+00:00",
       "durationSeconds": 4006,
       "summary": null,
-      "stale": false
-    },
-    {
-      "id": "fb7414cc7edf8de9",
-      "feedId": "halperin-youtube",
-      "personId": "halperin",
-      "personName": "Mark Halperin",
-      "showName": "2WAY",
-      "color": "#7aa2e3",
-      "kind": "video",
-      "source": "YouTube",
-      "title": "\"Is JD Vance a Closet Socialist, or Are the People Claiming That Just Being Willfully Ignorant?\"",
-      "url": "https://www.youtube.com/watch?v=o90-I-BavE4",
-      "audioUrl": null,
-      "videoFile": null,
-      "embedUrl": "https://www.youtube.com/embed/o90-I-BavE4?playsinline=1",
-      "thumbnail": "https://i4.ytimg.com/vi/o90-I-BavE4/hqdefault.jpg",
-      "publishedAt": "2026-12-10T11:00:09+00:00",
-      "durationSeconds": null,
-      "summary": "Full episode: https://youtube.com/live/foBror2Iu6s Join Mark Halperin, Larry O’Connor, and Kevin Walling for today’s live edition of The Morning Meeting, featuring analysis of the day’s biggest political stories, lively debate, and questions from members of the 2WAY community. The Morning Meeting is a live weekday political news program covering the latest developments in Washington, elections, campaigns, public…",
       "stale": false
     },
     {
