@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T19:17:41.370353+00:00",
+  "generatedAt": "2026-12-14T01:46:54.793136+00:00",
   "people": [
     {
       "id": "fuentes",
@@ -189,6 +189,26 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "fd36eaf9310ab70c",
+      "feedId": "jashinsky-youtube",
+      "personId": "jashinsky",
+      "personName": "Emily Jashinsky",
+      "showName": "After Party",
+      "color": "#5eb8b0",
+      "kind": "video",
+      "source": "YouTube",
+      "title": "Joe Rogan and Helen Andrews Expose the Spiritual Void Behind Wokeness",
+      "url": "https://www.youtube.com/watch?v=F0rQl-6wNHY",
+      "audioUrl": null,
+      "videoFile": null,
+      "embedUrl": "https://www.youtube.com/embed/F0rQl-6wNHY?playsinline=1",
+      "thumbnail": "https://i3.ytimg.com/vi/F0rQl-6wNHY/hqdefault.jpg",
+      "publishedAt": "2026-12-13T21:00:25+00:00",
+      "durationSeconds": null,
+      "summary": "Emily Jashinsky is joined by master sculptor Sabin Howard and his wife, author and filmmaker Traci Slatton Howard, as they react to Helen Andrews' conversation with Joe Rogan about wokeness becoming a substitute for religion. They explore the connection between faith, beauty and artistic excellence, while Traci shares her personal frustrations with the direction of the Episcopal Church, and more… Full Show:…",
+      "stale": false
+    },
     {
       "id": "0900e5300a853aeb",
       "feedId": "kelly-youtube",
@@ -1087,26 +1107,6 @@
       "publishedAt": "2026-12-09T00:38:00+00:00",
       "durationSeconds": 3848,
       "summary": "2WAY TONIGHT with Mark Halperin. Every weekday evening Mark and our special guests discuss President Trump's second term, Democrat realignment & the day’s political news. They also take live questions from our Zoom participants. Mark’s featured guests this evening include GOP strategist Albert Eisenberg and Madeline Summerville, a Democratic strategist. Follow us: / 2waytvapp https://www.2Way.TV Learn more about…",
-      "stale": false
-    },
-    {
-      "id": "4feb121703455e6e",
-      "feedId": "jashinsky-youtube",
-      "personId": "jashinsky",
-      "personName": "Emily Jashinsky",
-      "showName": "After Party",
-      "color": "#5eb8b0",
-      "kind": "video",
-      "source": "YouTube",
-      "title": "Are We All Being PLAYED by Nathan Fielder and Amanda Seyfried?",
-      "url": "https://www.youtube.com/watch?v=cc35ISzX_VI",
-      "audioUrl": null,
-      "videoFile": null,
-      "embedUrl": "https://www.youtube.com/embed/cc35ISzX_VI?playsinline=1",
-      "thumbnail": "https://i4.ytimg.com/vi/cc35ISzX_VI/hqdefault.jpg",
-      "publishedAt": "2026-12-09T00:00:24+00:00",
-      "durationSeconds": null,
-      "summary": "Emily Jashinsky is joined by “Breaking Points” Executive Producer Griffin Davis. They weigh in on Amanda Seyfried's surprise divorce, the speculation surrounding her relationship with Nathan Fielder, and her revealing interview with Seth Rogen. Could the latest tabloid headlines be an intentional extension of Fielder's film “You Can See Everything” and its commentary on media manipulation? Full Show:…",
       "stale": false
     },
     {
