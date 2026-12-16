@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T01:20:11.287924+00:00",
+  "generatedAt": "2026-12-16T06:59:48.425950+00:00",
   "people": [
     {
       "id": "fuentes",
@@ -64,10 +64,10 @@
       "kind": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFzJXNzqz6VMHSNInQt_7q6w",
       "parser": "feed",
-      "ok": true,
-      "stale": false,
+      "ok": false,
+      "stale": true,
       "itemCount": 8,
-      "error": null
+      "error": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFzJXNzqz6VMHSNInQt_7q6w. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti"
     },
     {
       "id": "kelly-podcast",
@@ -90,10 +90,10 @@
       "kind": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFRmdj5PSPuTWRtqzqGpMLKg",
       "parser": "feed",
-      "ok": true,
-      "stale": false,
+      "ok": false,
+      "stale": true,
       "itemCount": 8,
-      "error": null
+      "error": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFRmdj5PSPuTWRtqzqGpMLKg. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti"
     },
     {
       "id": "jashinsky-podcast",
@@ -116,10 +116,10 @@
       "kind": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFq7OKQb6_1tbA73oSloIiZQ",
       "parser": "feed",
-      "ok": true,
-      "stale": false,
+      "ok": false,
+      "stale": true,
       "itemCount": 8,
-      "error": null
+      "error": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFq7OKQb6_1tbA73oSloIiZQ. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti"
     },
     {
       "id": "halperin-tonight",
@@ -187,8 +187,70 @@
       "error": null
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "feedId": "kelly-youtube",
+      "personName": "Megyn Kelly",
+      "source": "YouTube",
+      "message": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFzJXNzqz6VMHSNInQt_7q6w. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti",
+      "keptPrevious": true
+    },
+    {
+      "feedId": "jashinsky-youtube",
+      "personName": "Emily Jashinsky",
+      "source": "YouTube",
+      "message": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFRmdj5PSPuTWRtqzqGpMLKg. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti",
+      "keptPrevious": true
+    },
+    {
+      "feedId": "halperin-youtube",
+      "personName": "Mark Halperin",
+      "source": "YouTube",
+      "message": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFq7OKQb6_1tbA73oSloIiZQ. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti",
+      "keptPrevious": true
+    }
+  ],
   "items": [
+    {
+      "id": "9e9a96c781ec03eb",
+      "feedId": "fuentes-rumble",
+      "personId": "fuentes",
+      "personName": "Nick Fuentes",
+      "showName": "America First",
+      "color": "#e2b15a",
+      "kind": "video",
+      "source": "Rumble",
+      "title": "ICE AGENT CHARGED??? Pretti-Killer CHARGED By QUEER Prosecutor | America First Ep. 1794",
+      "url": "https://rumble.com/v7jzqmw-america-first-ep.-1794.html",
+      "audioUrl": null,
+      "videoFile": null,
+      "embedUrl": "https://rumble.com/embed/v7jzqmw/",
+      "thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/ff/s8/1/y/c/U/o/ycUoB.OvCc-small-ICE-AGENT-CHARGED-Pretti-Ki..jpg",
+      "publishedAt": "2026-12-16T01:29:50+00:00",
+      "durationSeconds": 0,
+      "summary": null,
+      "stale": false
+    },
+    {
+      "id": "a46587a44b8bdd73",
+      "feedId": "halperin-tonight",
+      "personId": "halperin",
+      "personName": "Mark Halperin",
+      "showName": "2WAY",
+      "color": "#7aa2e3",
+      "kind": "podcast",
+      "source": "2WAY Tonight",
+      "title": "2WAY TONIGHT | Mark Halperin on Trump’s Second Term, the Democrats and the Latest Political News",
+      "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/claritaspod.com/measure/prfx.byspotify.com/e/mgln.ai/e/796/mgln.ai/e/p1009843/traffic.megaphone.fm/GEMINIMEDIA1887308536.mp3",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/claritaspod.com/measure/prfx.byspotify.com/e/mgln.ai/e/796/mgln.ai/e/p1009843/traffic.megaphone.fm/GEMINIMEDIA1887308536.mp3",
+      "videoFile": null,
+      "embedUrl": null,
+      "thumbnail": "https://megaphone-images.spotifycdn.com/podcasts/81b75fc8-2087-11f0-ad83-fb57a77e224f/image/0effbedf931d2b338e84431a5d4da242.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "publishedAt": "2026-12-16T01:24:00+00:00",
+      "durationSeconds": 7549,
+      "summary": "2WAY TONIGHT with Mark Halperin. Every weekday evening Mark and our special guests discuss President Trump's second term, Democrat realignment & the day’s political news. They also take live questions from our Zoom participants. Mark’s featured guests this evening include Dylan Housman of the Daily Wire and Matt Bennett of Third Way. Follow us: / 2waytvapp https://www.2Way.TV Learn more about your ad choices.…",
+      "stale": false
+    },
     {
       "id": "cd40efa984318e5c",
       "feedId": "kelly-youtube",
@@ -1250,26 +1312,6 @@
       "stale": false
     },
     {
-      "id": "6c1baa05bbfb9d49",
-      "feedId": "halperin-tonight",
-      "personId": "halperin",
-      "personName": "Mark Halperin",
-      "showName": "2WAY",
-      "color": "#7aa2e3",
-      "kind": "podcast",
-      "source": "2WAY Tonight",
-      "title": "2WAY TONIGHT | Mark Halperin on Trump’s Second Term, the Democrats and the Latest Political News",
-      "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/claritaspod.com/measure/prfx.byspotify.com/e/mgln.ai/e/796/mgln.ai/e/p1009843/traffic.megaphone.fm/GEMINIMEDIA3672510147.mp3",
-      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/claritaspod.com/measure/prfx.byspotify.com/e/mgln.ai/e/796/mgln.ai/e/p1009843/traffic.megaphone.fm/GEMINIMEDIA3672510147.mp3",
-      "videoFile": null,
-      "embedUrl": null,
-      "thumbnail": "https://megaphone-images.spotifycdn.com/podcasts/81b75fc8-2087-11f0-ad83-fb57a77e224f/image/0effbedf931d2b338e84431a5d4da242.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-      "publishedAt": "2026-12-09T00:38:00+00:00",
-      "durationSeconds": 3848,
-      "summary": "2WAY TONIGHT with Mark Halperin. Every weekday evening Mark and our special guests discuss President Trump's second term, Democrat realignment & the day’s political news. They also take live questions from our Zoom participants. Mark’s featured guests this evening include GOP strategist Albert Eisenberg and Madeline Summerville, a Democratic strategist. Follow us: / 2waytvapp https://www.2Way.TV Learn more about…",
-      "stale": false
-    },
-    {
       "id": "2703df493846afcf",
       "feedId": "curry-keeper",
       "personId": "curry",
@@ -1367,26 +1409,6 @@
       "publishedAt": "2026-12-07T18:41:34+00:00",
       "durationSeconds": 5592,
       "summary": "Adam Curry and Pastor Jimmy Pruitt take apart the quantum encryption scare, share code like it's 1984 with a listener-built Community Connector prompt, and ask whether we should pray in our minds or out loud. It's God, the world and other things on Episode 65 of \"We Get To Do This\" Full shownotes at WGTDT.com We Get To Do This is supported entirely by you - no advertisers, no sponsors, no network. Thank you to…",
-      "stale": false
-    },
-    {
-      "id": "18af57354a28ef55",
-      "feedId": "fuentes-rumble",
-      "personId": "fuentes",
-      "personName": "Nick Fuentes",
-      "showName": "America First",
-      "color": "#e2b15a",
-      "kind": "video",
-      "source": "Rumble",
-      "title": "THIS IS MY CITY!!!",
-      "url": "https://rumble.com/v7ji9wu-this-is-my-city.html",
-      "audioUrl": null,
-      "videoFile": null,
-      "embedUrl": "https://rumble.com/embed/v7ji9wu/",
-      "thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/04/s8/1/U/g/N/l/UgNlB.OvCc-small-THIS-IS-MY-CITY..jpg",
-      "publishedAt": "2026-12-07T13:00:00+00:00",
-      "durationSeconds": 10152,
-      "summary": null,
       "stale": false
     },
     {
