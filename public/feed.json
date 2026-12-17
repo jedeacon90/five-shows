@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T01:02:03.613909+00:00",
+  "generatedAt": "2026-12-17T02:05:43.793015+00:00",
   "people": [
     {
       "id": "fuentes",
@@ -189,6 +189,46 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "2633dea5b914b966",
+      "feedId": "kelly-youtube",
+      "personId": "kelly",
+      "personName": "Megyn Kelly",
+      "showName": "The Megyn Kelly Show",
+      "color": "#e07a8a",
+      "kind": "video",
+      "source": "YouTube",
+      "title": "The Self-Defense Argument For the Road Rage Shooting of Olivia Kim Quinn",
+      "url": "https://www.youtube.com/watch?v=qVkvdnYg-nM",
+      "audioUrl": null,
+      "videoFile": null,
+      "embedUrl": "https://www.youtube.com/embed/qVkvdnYg-nM?playsinline=1",
+      "thumbnail": "https://i2.ytimg.com/vi/qVkvdnYg-nM/hqdefault.jpg",
+      "publishedAt": "2026-12-17T02:00:30+00:00",
+      "durationSeconds": null,
+      "summary": "Megyn Kelly is joined by Matt Murphy, co-host of \"In The Well,\" and Viva Frei, Rumble creator, to discuss the self-defense law in California, the truth about the woman's past mental health issues and 2023 road rage incident, and more. Birch Gold: Text MK to 989898 and get your free info kit on gold LIKE & SUBSCRIBE for new videos everyday: https://bit.ly/3Aw93yw Watch full clips of The Megyn Kelly Show here:…",
+      "stale": false
+    },
+    {
+      "id": "e1d420642aa1d96d",
+      "feedId": "halperin-tonight",
+      "personId": "halperin",
+      "personName": "Mark Halperin",
+      "showName": "2WAY",
+      "color": "#7aa2e3",
+      "kind": "podcast",
+      "source": "2WAY Tonight",
+      "title": "2WAY TONIGHT | Mark Halperin on Trump’s Second Term, the Democrats and the Latest Political News",
+      "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/claritaspod.com/measure/prfx.byspotify.com/e/mgln.ai/e/796/mgln.ai/e/p1009843/traffic.megaphone.fm/GEMINIMEDIA7966659445.mp3",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/claritaspod.com/measure/prfx.byspotify.com/e/mgln.ai/e/796/mgln.ai/e/p1009843/traffic.megaphone.fm/GEMINIMEDIA7966659445.mp3",
+      "videoFile": null,
+      "embedUrl": null,
+      "thumbnail": "https://megaphone-images.spotifycdn.com/podcasts/81b75fc8-2087-11f0-ad83-fb57a77e224f/image/0effbedf931d2b338e84431a5d4da242.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "publishedAt": "2026-12-17T01:41:00+00:00",
+      "durationSeconds": 7289,
+      "summary": "2WAY TONIGHT with Mark Halperin. Every weekday evening Mark and our special guests discuss President Trump's second term, Democrat realignment & the day’s political news. They also take live questions from our Zoom participants. Follow us: / 2waytvapp https://www.2Way.TV Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "stale": false
+    },
     {
       "id": "b7b57b6b5fe96d19",
       "feedId": "kelly-youtube",
@@ -507,26 +547,6 @@
       "publishedAt": "2026-12-16T11:00:27+00:00",
       "durationSeconds": null,
       "summary": "Full episode: https://youtube.com/live/3-L84QBYSOk Join Mark Halperin, Larry O’Connor, and Kevin Walling for today’s live edition of The Morning Meeting, featuring analysis of the day’s biggest political stories, lively debate, and questions from members of the 2WAY community. The Morning Meeting is a live weekday political news program covering the latest developments in Washington, elections, campaigns, public…",
-      "stale": false
-    },
-    {
-      "id": "9fb293acb8c5b366",
-      "feedId": "kelly-youtube",
-      "personId": "kelly",
-      "personName": "Megyn Kelly",
-      "showName": "The Megyn Kelly Show",
-      "color": "#e07a8a",
-      "kind": "video",
-      "source": "YouTube",
-      "title": "Trump and World Leaders Talk Ukraine and AI, Comey Case Dismissed, Plane Collision: AM Update 12/16",
-      "url": "https://www.youtube.com/watch?v=XgdsJOnXLOI",
-      "audioUrl": null,
-      "videoFile": null,
-      "embedUrl": "https://www.youtube.com/embed/XgdsJOnXLOI?playsinline=1",
-      "thumbnail": "https://i1.ytimg.com/vi/XgdsJOnXLOI/hqdefault.jpg",
-      "publishedAt": "2026-12-16T10:30:25+00:00",
-      "durationSeconds": null,
-      "summary": "President Trump wraps up the G20 summit in Florida, questioning Ukrainian President Zelensky’s commitment to ending the war with Russia, and agreeing to further cooperation on AI. A New York Times investigation reveals how Jeffrey Epstein reportedly leveraged his network of young women to cultivate business relationships and influence among the world's elite. The Justice Department suffers another legal setback…",
       "stale": false
     },
     {
@@ -1247,26 +1267,6 @@
       "publishedAt": "2026-12-10T01:40:06+00:00",
       "durationSeconds": 12814,
       "summary": null,
-      "stale": false
-    },
-    {
-      "id": "a0b78c8e36e4049d",
-      "feedId": "halperin-tonight",
-      "personId": "halperin",
-      "personName": "Mark Halperin",
-      "showName": "2WAY",
-      "color": "#7aa2e3",
-      "kind": "podcast",
-      "source": "2WAY Tonight",
-      "title": "Obama Warns Democrats, Don't Get Too Cocky From Midterms: \"People Were Still Angry About Gas Prices\"",
-      "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/claritaspod.com/measure/prfx.byspotify.com/e/mgln.ai/e/796/mgln.ai/e/p1009843/traffic.megaphone.fm/GEMINIMEDIA2383607827.mp3",
-      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/claritaspod.com/measure/prfx.byspotify.com/e/mgln.ai/e/796/mgln.ai/e/p1009843/traffic.megaphone.fm/GEMINIMEDIA2383607827.mp3",
-      "videoFile": null,
-      "embedUrl": null,
-      "thumbnail": "https://megaphone-images.spotifycdn.com/podcasts/81b75fc8-2087-11f0-ad83-fb57a77e224f/image/0effbedf931d2b338e84431a5d4da242.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-      "publishedAt": "2026-12-09T23:52:00+00:00",
-      "durationSeconds": 3718,
-      "summary": "2WAY TONIGHT with Mark Halperin. Every weekday evening Mark and our special guests discuss President Trump's second term, Democrat realignment & the day’s political news. They also take live questions from our Zoom participants. Follow us: / 2waytvapp https://www.2Way.TV Learn more about your ad choices. Visit megaphone.fm/adchoices",
       "stale": false
     },
     {
