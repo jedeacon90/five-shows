@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T01:01:16.714727+00:00",
+  "generatedAt": "2026-12-18T07:03:26.285801+00:00",
   "people": [
     {
       "id": "fuentes",
@@ -64,10 +64,10 @@
       "kind": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFzJXNzqz6VMHSNInQt_7q6w",
       "parser": "feed",
-      "ok": true,
-      "stale": false,
+      "ok": false,
+      "stale": true,
       "itemCount": 8,
-      "error": null
+      "error": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFzJXNzqz6VMHSNInQt_7q6w. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti"
     },
     {
       "id": "kelly-podcast",
@@ -90,10 +90,10 @@
       "kind": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFRmdj5PSPuTWRtqzqGpMLKg",
       "parser": "feed",
-      "ok": true,
-      "stale": false,
+      "ok": false,
+      "stale": true,
       "itemCount": 8,
-      "error": null
+      "error": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFRmdj5PSPuTWRtqzqGpMLKg. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti"
     },
     {
       "id": "jashinsky-podcast",
@@ -116,10 +116,10 @@
       "kind": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFq7OKQb6_1tbA73oSloIiZQ",
       "parser": "feed",
-      "ok": true,
-      "stale": false,
+      "ok": false,
+      "stale": true,
       "itemCount": 8,
-      "error": null
+      "error": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFq7OKQb6_1tbA73oSloIiZQ. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti"
     },
     {
       "id": "halperin-tonight",
@@ -187,8 +187,50 @@
       "error": null
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "feedId": "kelly-youtube",
+      "personName": "Megyn Kelly",
+      "source": "YouTube",
+      "message": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFzJXNzqz6VMHSNInQt_7q6w. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti",
+      "keptPrevious": true
+    },
+    {
+      "feedId": "jashinsky-youtube",
+      "personName": "Emily Jashinsky",
+      "source": "YouTube",
+      "message": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFRmdj5PSPuTWRtqzqGpMLKg. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti",
+      "keptPrevious": true
+    },
+    {
+      "feedId": "halperin-youtube",
+      "personName": "Mark Halperin",
+      "source": "YouTube",
+      "message": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFq7OKQb6_1tbA73oSloIiZQ. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti",
+      "keptPrevious": true
+    }
+  ],
   "items": [
+    {
+      "id": "99635ad429f6a721",
+      "feedId": "halperin-tonight",
+      "personId": "halperin",
+      "personName": "Mark Halperin",
+      "showName": "2WAY",
+      "color": "#7aa2e3",
+      "kind": "podcast",
+      "source": "2WAY Tonight",
+      "title": "Democrats \"Fail To Deliver a Kill Shot\" to Howard Lutnick Over Jensen Huang, Nvidia Scanda",
+      "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/claritaspod.com/measure/prfx.byspotify.com/e/mgln.ai/e/796/mgln.ai/e/p1009843/traffic.megaphone.fm/GEMINIMEDIA5593879769.mp3",
+      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/claritaspod.com/measure/prfx.byspotify.com/e/mgln.ai/e/796/mgln.ai/e/p1009843/traffic.megaphone.fm/GEMINIMEDIA5593879769.mp3",
+      "videoFile": null,
+      "embedUrl": null,
+      "thumbnail": "https://megaphone-images.spotifycdn.com/podcasts/81b75fc8-2087-11f0-ad83-fb57a77e224f/image/0effbedf931d2b338e84431a5d4da242.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
+      "publishedAt": "2026-12-18T01:35:00+00:00",
+      "durationSeconds": 4661,
+      "summary": "2WAY TONIGHT with Mark Halperin. Every weekday evening Mark and our special guests discuss President Trump's second term, Democrat realignment & the day’s political news. They also take live questions from our Zoom participants. Follow us: / 2waytvapp https://www.2Way.TV Learn more about your ad choices. Visit megaphone.fm/adchoices",
+      "stale": false
+    },
     {
       "id": "bc350b5104cb1630",
       "feedId": "jashinsky-youtube",
@@ -1207,26 +1249,6 @@
       "publishedAt": "2026-12-11T02:03:11+00:00",
       "durationSeconds": 14051,
       "summary": null,
-      "stale": false
-    },
-    {
-      "id": "7272bec2314e03a3",
-      "feedId": "halperin-tonight",
-      "personId": "halperin",
-      "personName": "Mark Halperin",
-      "showName": "2WAY",
-      "color": "#7aa2e3",
-      "kind": "podcast",
-      "source": "2WAY Tonight",
-      "title": "2WAY TONIGHT | Mark Halperin on Trump’s Second Term, the Democrats and the Latest Political News",
-      "url": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/claritaspod.com/measure/prfx.byspotify.com/e/mgln.ai/e/796/mgln.ai/e/p1009843/traffic.megaphone.fm/GEMINIMEDIA8773019812.mp3",
-      "audioUrl": "https://www.podtrac.com/pts/redirect.mp3/pdst.fm/e/pscrb.fm/rss/p/claritaspod.com/measure/prfx.byspotify.com/e/mgln.ai/e/796/mgln.ai/e/p1009843/traffic.megaphone.fm/GEMINIMEDIA8773019812.mp3",
-      "videoFile": null,
-      "embedUrl": null,
-      "thumbnail": "https://megaphone-images.spotifycdn.com/podcasts/81b75fc8-2087-11f0-ad83-fb57a77e224f/image/0effbedf931d2b338e84431a5d4da242.png?max-w=3000&max-h=3000&fit=crop&auto=format,compress",
-      "publishedAt": "2026-12-10T23:43:00+00:00",
-      "durationSeconds": 3722,
-      "summary": "2WAY TONIGHT with Mark Halperin. Every weekday evening Mark and our special guests discuss President Trump's second term, Democrat realignment & the day’s political news. They also take live questions from our Zoom participants. Follow us: / 2waytvapp https://www.2Way.TV Learn more about your ad choices. Visit megaphone.fm/adchoices",
       "stale": false
     },
     {
