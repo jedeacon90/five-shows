@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T06:56:10.112231+00:00",
+  "generatedAt": "2026-12-20T12:54:35.731635+00:00",
   "people": [
     {
       "id": "fuentes",
@@ -64,10 +64,10 @@
       "kind": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFzJXNzqz6VMHSNInQt_7q6w",
       "parser": "feed",
-      "ok": false,
-      "stale": true,
+      "ok": true,
+      "stale": false,
       "itemCount": 8,
-      "error": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFzJXNzqz6VMHSNInQt_7q6w. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti"
+      "error": null
     },
     {
       "id": "kelly-podcast",
@@ -90,10 +90,10 @@
       "kind": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFRmdj5PSPuTWRtqzqGpMLKg",
       "parser": "feed",
-      "ok": false,
-      "stale": true,
+      "ok": true,
+      "stale": false,
       "itemCount": 8,
-      "error": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFRmdj5PSPuTWRtqzqGpMLKg. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti"
+      "error": null
     },
     {
       "id": "jashinsky-podcast",
@@ -116,10 +116,10 @@
       "kind": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFq7OKQb6_1tbA73oSloIiZQ",
       "parser": "feed",
-      "ok": false,
-      "stale": true,
+      "ok": true,
+      "stale": false,
       "itemCount": 8,
-      "error": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFq7OKQb6_1tbA73oSloIiZQ. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti"
+      "error": null
     },
     {
       "id": "halperin-tonight",
@@ -187,30 +187,48 @@
       "error": null
     }
   ],
-  "errors": [
-    {
-      "feedId": "kelly-youtube",
-      "personName": "Megyn Kelly",
-      "source": "YouTube",
-      "message": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFzJXNzqz6VMHSNInQt_7q6w. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti",
-      "keptPrevious": true
-    },
-    {
-      "feedId": "jashinsky-youtube",
-      "personName": "Emily Jashinsky",
-      "source": "YouTube",
-      "message": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFRmdj5PSPuTWRtqzqGpMLKg. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti",
-      "keptPrevious": true
-    },
-    {
-      "feedId": "halperin-youtube",
-      "personName": "Mark Halperin",
-      "source": "YouTube",
-      "message": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFq7OKQb6_1tbA73oSloIiZQ. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti",
-      "keptPrevious": true
-    }
-  ],
+  "errors": [],
   "items": [
+    {
+      "id": "10982baecd5ea293",
+      "feedId": "halperin-youtube",
+      "personId": "halperin",
+      "personName": "Mark Halperin",
+      "showName": "2WAY",
+      "color": "#7aa2e3",
+      "kind": "video",
+      "source": "YouTube",
+      "title": "\"The Future of My Party Is in 2028 With the Governors\": GOP Eyes New Matchups",
+      "url": "https://www.youtube.com/watch?v=Ja-i6TKDw1c",
+      "audioUrl": null,
+      "videoFile": null,
+      "embedUrl": "https://www.youtube.com/embed/Ja-i6TKDw1c?playsinline=1",
+      "thumbnail": "https://i3.ytimg.com/vi/Ja-i6TKDw1c/hqdefault.jpg",
+      "publishedAt": "2026-12-20T11:00:30+00:00",
+      "durationSeconds": null,
+      "summary": "Full episode: https://youtube.com/live/1X803WtcX2U Join Mark Halperin, Larry O’Connor, and Kevin Walling for today’s live edition of The Morning Meeting, featuring analysis of the day’s biggest political stories, lively debate, and questions from members of the 2WAY community. The Morning Meeting is a live weekday political news program covering the latest developments in Washington, elections, campaigns, public…",
+      "stale": false
+    },
+    {
+      "id": "63eb1f86a425d73c",
+      "feedId": "halperin-youtube",
+      "personId": "halperin",
+      "personName": "Mark Halperin",
+      "showName": "2WAY",
+      "color": "#7aa2e3",
+      "kind": "video",
+      "source": "YouTube",
+      "title": "\"He Defended Himself Very Well\": Trump Backs Lutnick After Nvidia Hearing",
+      "url": "https://www.youtube.com/watch?v=xaxHsq-1NO4",
+      "audioUrl": null,
+      "videoFile": null,
+      "embedUrl": "https://www.youtube.com/embed/xaxHsq-1NO4?playsinline=1",
+      "thumbnail": "https://i1.ytimg.com/vi/xaxHsq-1NO4/hqdefault.jpg",
+      "publishedAt": "2026-12-20T06:45:32+00:00",
+      "durationSeconds": null,
+      "summary": "Full episode: https://youtube.com/live/juRqtIC8yzk Join Mark Halperin, Larry O’Connor, and Kevin Walling for today’s live edition of The Morning Meeting, featuring analysis of the day’s biggest political stories, lively debate, and questions from members of the 2WAY community. The Morning Meeting is a live weekday political news program covering the latest developments in Washington, elections, campaigns, public…",
+      "stale": false
+    },
     {
       "id": "8e551599e1f071bd",
       "feedId": "halperin-youtube",
@@ -609,46 +627,6 @@
       "publishedAt": "2026-12-18T10:30:00+00:00",
       "durationSeconds": 995,
       "summary": "Congress overrides President Trump’s veto of legislation aimed at releasing more Jeffrey Epstein records, setting the stage for a legal battle with the Justice Department. Commerce Secretary Howard Lutnick faces bipartisan scrutiny on Capitol Hill over his department’s handling of the alleged smuggling of advanced Nvidia chips into China. A Virginia teenager accused of fatally stabbing his father, a technology…",
-      "stale": false
-    },
-    {
-      "id": "761b06821308b089",
-      "feedId": "halperin-youtube",
-      "personId": "halperin",
-      "personName": "Mark Halperin",
-      "showName": "2WAY",
-      "color": "#7aa2e3",
-      "kind": "video",
-      "source": "YouTube",
-      "title": "Can JD Vance Rebuild Trump’s Coalition for 2028?",
-      "url": "https://www.youtube.com/watch?v=zMlr572RI8E",
-      "audioUrl": null,
-      "videoFile": null,
-      "embedUrl": "https://www.youtube.com/embed/zMlr572RI8E?playsinline=1",
-      "thumbnail": "https://i3.ytimg.com/vi/zMlr572RI8E/hqdefault.jpg",
-      "publishedAt": "2026-12-18T06:00:06+00:00",
-      "durationSeconds": null,
-      "summary": "Full episode: https://youtube.com/live/7CgxDKNgQeM Join Mark Halperin, Larry O’Connor, and Kevin Walling for today’s live edition of The Morning Meeting, featuring analysis of the day’s biggest political stories, lively debate, and questions from members of the 2WAY community. The Morning Meeting is a live weekday political news program covering the latest developments in Washington, elections, campaigns, public…",
-      "stale": false
-    },
-    {
-      "id": "588f360a00a3b50d",
-      "feedId": "halperin-youtube",
-      "personId": "halperin",
-      "personName": "Mark Halperin",
-      "showName": "2WAY",
-      "color": "#7aa2e3",
-      "kind": "video",
-      "source": "YouTube",
-      "title": "\"Sucking Up to the Teachers Unions Is Like 1990 Behavior\": Shapiro’s 2028 Play",
-      "url": "https://www.youtube.com/watch?v=Gyi2_W8vJNM",
-      "audioUrl": null,
-      "videoFile": null,
-      "embedUrl": "https://www.youtube.com/embed/Gyi2_W8vJNM?playsinline=1",
-      "thumbnail": "https://i4.ytimg.com/vi/Gyi2_W8vJNM/hqdefault.jpg",
-      "publishedAt": "2026-12-18T04:48:44+00:00",
-      "durationSeconds": null,
-      "summary": "Full episode: https://youtube.com/live/lbNbEjukaWw Join Mark Halperin, Larry O’Connor, and Kevin Walling for today’s live edition of The Morning Meeting, featuring analysis of the day’s biggest political stories, lively debate, and questions from members of the 2WAY community. The Morning Meeting is a live weekday political news program covering the latest developments in Washington, elections, campaigns, public…",
       "stale": false
     },
     {
