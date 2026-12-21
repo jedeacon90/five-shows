@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-20T18:53:09.350661+00:00",
+  "generatedAt": "2026-12-21T01:33:36.791670+00:00",
   "people": [
     {
       "id": "fuentes",
@@ -189,6 +189,26 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "fa239cc43d10bad6",
+      "feedId": "jashinsky-youtube",
+      "personId": "jashinsky",
+      "personName": "Emily Jashinsky",
+      "showName": "After Party",
+      "color": "#5eb8b0",
+      "kind": "video",
+      "source": "YouTube",
+      "title": "Robert Pattinson: Hollywood ABOLISHED 'Virile' Male Heroes",
+      "url": "https://www.youtube.com/watch?v=xKzu3L3GReQ",
+      "audioUrl": null,
+      "videoFile": null,
+      "embedUrl": "https://www.youtube.com/embed/xKzu3L3GReQ?playsinline=1",
+      "thumbnail": "https://i1.ytimg.com/vi/xKzu3L3GReQ/hqdefault.jpg",
+      "publishedAt": "2026-12-20T21:00:39+00:00",
+      "durationSeconds": null,
+      "summary": "Emily Jashinsky is joined by RealClearPolitics co-founder and president Tom Bevan as they react to Robert Pattinson and Quentin Tarantino's comments about the disappearance of traditionally masculine heroes in Hollywood. Emily and Tom question whether Hollywood has fundamentally misread its audience, explore what's missing from today's leading men, and discuss the lessons the industry should have learned from the…",
+      "stale": false
+    },
     {
       "id": "10982baecd5ea293",
       "feedId": "halperin-youtube",
@@ -1027,26 +1047,6 @@
       "publishedAt": "2026-12-15T23:39:53+00:00",
       "durationSeconds": 4085,
       "summary": "Pop the cork! Tina comes to the mic a few Prosecco cranberry ice cubes in, straight from her first Christmas girlfriends' soiree, where Adam wore an apron and served all afternoon. \"Everyone said my husband wouldn't do that.\" Then the charges pile up: cobwebs in Adam's studio, a Christmas card fished out of the trash, a pulled-down T-shirt (body shaming?), a car wash that went wrong, and the worst crime of all:…",
-      "stale": false
-    },
-    {
-      "id": "434c6acdafecab48",
-      "feedId": "jashinsky-youtube",
-      "personId": "jashinsky",
-      "personName": "Emily Jashinsky",
-      "showName": "After Party",
-      "color": "#5eb8b0",
-      "kind": "video",
-      "source": "YouTube",
-      "title": "Kelsey Grammer's Comments Expose a HUGE Generational Disconnect",
-      "url": "https://www.youtube.com/watch?v=b-Ll8eF3gfk",
-      "audioUrl": null,
-      "videoFile": null,
-      "embedUrl": "https://www.youtube.com/embed/b-Ll8eF3gfk?playsinline=1",
-      "thumbnail": "https://i3.ytimg.com/vi/b-Ll8eF3gfk/hqdefault.jpg",
-      "publishedAt": "2026-12-15T21:00:37+00:00",
-      "durationSeconds": null,
-      "summary": "Emily Jashinsky is joined by RealClearPolitics co-founder and president Tom Bevan as they react to Kelsey Grammer's advice to young Americans struggling financially. Emily and Tom discuss the limitations of the “pull yourself up by your bootstraps” mentality, the economic challenges facing younger generations, and why dismissing their concerns could have serious political consequences. Full Show:…",
       "stale": false
     },
     {
