@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T13:05:07.338546+00:00",
+  "generatedAt": "2026-12-21T18:54:34.173010+00:00",
   "people": [
     {
       "id": "fuentes",
@@ -830,6 +830,26 @@
       "stale": false
     },
     {
+      "id": "d2653ea5a3063aa1",
+      "feedId": "jashinsky-youtube",
+      "personId": "jashinsky",
+      "personName": "Emily Jashinsky",
+      "showName": "After Party",
+      "color": "#5eb8b0",
+      "kind": "video",
+      "source": "YouTube",
+      "title": "Tim Miller Takes Emily INSIDE The MAGA Takeover That Shocked His Powerful Friends",
+      "url": "https://www.youtube.com/watch?v=4I-8qNKpqYM",
+      "audioUrl": null,
+      "videoFile": null,
+      "embedUrl": "https://www.youtube.com/embed/4I-8qNKpqYM?playsinline=1",
+      "thumbnail": "https://i1.ytimg.com/vi/4I-8qNKpqYM/hqdefault.jpg",
+      "publishedAt": "2026-12-17T04:18:09+00:00",
+      "durationSeconds": null,
+      "summary": "Emily Jashinsky is joined by Tim Miller, host of \"The Bulwark Daily\" and author of \"Why We Did It,\" for a candid conversation about the political realignment of the last decade and what comes next in a post-Trump era. They discuss the surprising success of “The Bulwark,” Miller's regrets about his time as a Republican operative, how Washington's political culture has changed, the rise of populism on both sides of…",
+      "stale": false
+    },
+    {
       "id": "e1d420642aa1d96d",
       "feedId": "halperin-tonight",
       "personId": "halperin",
@@ -1007,26 +1027,6 @@
       "publishedAt": "2026-12-16T01:24:00+00:00",
       "durationSeconds": 7549,
       "summary": "2WAY TONIGHT with Mark Halperin. Every weekday evening Mark and our special guests discuss President Trump's second term, Democrat realignment & the day’s political news. They also take live questions from our Zoom participants. Mark’s featured guests this evening include Dylan Housman of the Daily Wire and Matt Bennett of Third Way. Follow us: / 2waytvapp https://www.2Way.TV Learn more about your ad choices.…",
-      "stale": false
-    },
-    {
-      "id": "9d09290d692ac5aa",
-      "feedId": "jashinsky-youtube",
-      "personId": "jashinsky",
-      "personName": "Emily Jashinsky",
-      "showName": "After Party",
-      "color": "#5eb8b0",
-      "kind": "video",
-      "source": "YouTube",
-      "title": "Justin Timberlake's Attempt to Rehab His Image Just BACKFIRED",
-      "url": "https://www.youtube.com/watch?v=C2NNwkkIQ7g",
-      "audioUrl": null,
-      "videoFile": null,
-      "embedUrl": "https://www.youtube.com/embed/C2NNwkkIQ7g?playsinline=1",
-      "thumbnail": "https://i4.ytimg.com/vi/C2NNwkkIQ7g/hqdefault.jpg",
-      "publishedAt": "2026-12-16T00:00:02+00:00",
-      "durationSeconds": null,
-      "summary": "Emily Jashinsky reacts to the backlash surrounding Justin Timberlake's new documentary, including his comments about Britney Spears and his contentious interactions with the film crew. Emily examines why the documentary may have done more damage than good to his public image, the dark side of growing up in Hollywood, and why celebrities can no longer control their own narratives the way they once could. Full…",
       "stale": false
     },
     {
