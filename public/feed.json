@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T01:04:23.365004+00:00",
+  "generatedAt": "2026-12-22T07:09:04.978363+00:00",
   "people": [
     {
       "id": "fuentes",
@@ -64,10 +64,10 @@
       "kind": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFzJXNzqz6VMHSNInQt_7q6w",
       "parser": "feed",
-      "ok": true,
-      "stale": false,
+      "ok": false,
+      "stale": true,
       "itemCount": 8,
-      "error": null
+      "error": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFzJXNzqz6VMHSNInQt_7q6w. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti"
     },
     {
       "id": "kelly-podcast",
@@ -90,10 +90,10 @@
       "kind": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFRmdj5PSPuTWRtqzqGpMLKg",
       "parser": "feed",
-      "ok": true,
-      "stale": false,
+      "ok": false,
+      "stale": true,
       "itemCount": 8,
-      "error": null
+      "error": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFRmdj5PSPuTWRtqzqGpMLKg. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti"
     },
     {
       "id": "jashinsky-podcast",
@@ -116,10 +116,10 @@
       "kind": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFq7OKQb6_1tbA73oSloIiZQ",
       "parser": "feed",
-      "ok": true,
-      "stale": false,
+      "ok": false,
+      "stale": true,
       "itemCount": 8,
-      "error": null
+      "error": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFq7OKQb6_1tbA73oSloIiZQ. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti"
     },
     {
       "id": "halperin-tonight",
@@ -187,8 +187,50 @@
       "error": null
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "feedId": "kelly-youtube",
+      "personName": "Megyn Kelly",
+      "source": "YouTube",
+      "message": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFzJXNzqz6VMHSNInQt_7q6w. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti",
+      "keptPrevious": true
+    },
+    {
+      "feedId": "jashinsky-youtube",
+      "personName": "Emily Jashinsky",
+      "source": "YouTube",
+      "message": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFRmdj5PSPuTWRtqzqGpMLKg. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti",
+      "keptPrevious": true
+    },
+    {
+      "feedId": "halperin-youtube",
+      "personName": "Mark Halperin",
+      "source": "YouTube",
+      "message": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFq7OKQb6_1tbA73oSloIiZQ. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti",
+      "keptPrevious": true
+    }
+  ],
   "items": [
+    {
+      "id": "c04869f91b693766",
+      "feedId": "fuentes-rumble",
+      "personId": "fuentes",
+      "personName": "Nick Fuentes",
+      "showName": "America First",
+      "color": "#e2b15a",
+      "kind": "video",
+      "source": "Rumble",
+      "title": "FUENTES RALLY III",
+      "url": "https://rumble.com/v7kbl3q-fuentes-rally-iii.html",
+      "audioUrl": null,
+      "videoFile": null,
+      "embedUrl": "https://rumble.com/embed/v7kbl3q/",
+      "thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/87/s8/1/w/-/0/q/w-0qB.OvCc-small-FUENTES-RALLY-III..jpg",
+      "publishedAt": "2026-12-22T02:31:53+00:00",
+      "durationSeconds": 4797,
+      "summary": null,
+      "stale": false
+    },
     {
       "id": "d0249573600fb246",
       "feedId": "curry-wgtdt",
@@ -1427,26 +1469,6 @@
       "publishedAt": "2026-12-08T23:38:19+00:00",
       "durationSeconds": 4537,
       "summary": "Pop the cork! Adam pours a small glass of the house wine to get over the trauma of the Rodecaster spill (four dead buttons now). The Hearties report says goodbye to Abi-Jail, and Tina falls asleep during a Christmas movie. Then the big Fredericksburg weekend: Adam fluffs trees and goes for coffee, we watch the parade from a balcony, 18 young people are baptized in a horse trough, Tina learns how to make tamales…",
-      "stale": false
-    },
-    {
-      "id": "55b8ce112cb272b6",
-      "feedId": "fuentes-rumble",
-      "personId": "fuentes",
-      "personName": "Nick Fuentes",
-      "showName": "America First",
-      "color": "#e2b15a",
-      "kind": "video",
-      "source": "Rumble",
-      "title": "Tucker Carlson and Hasan Piker Visit Qatar",
-      "url": "https://rumble.com/v7jl14o-tucker-carlson-and-hasan-piker-suspiciously-visit-qatar-for-doha-forum.html",
-      "audioUrl": null,
-      "videoFile": null,
-      "embedUrl": "https://rumble.com/embed/v7jl14o/",
-      "thumbnail": "https://hugh.cdn.rumble.cloud/video/fwe2/c4/s8/1/4/F/g/m/4FgmB.OvCc-small-Tucker-Carlson-and-Hasan-Pi..jpg",
-      "publishedAt": "2026-12-08T17:00:00+00:00",
-      "durationSeconds": 2556,
-      "summary": null,
       "stale": false
     },
     {
