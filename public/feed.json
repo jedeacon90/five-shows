@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T07:09:04.978363+00:00",
+  "generatedAt": "2026-12-22T13:00:24.273727+00:00",
   "people": [
     {
       "id": "fuentes",
@@ -64,10 +64,10 @@
       "kind": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFzJXNzqz6VMHSNInQt_7q6w",
       "parser": "feed",
-      "ok": false,
-      "stale": true,
+      "ok": true,
+      "stale": false,
       "itemCount": 8,
-      "error": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFzJXNzqz6VMHSNInQt_7q6w. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti"
+      "error": null
     },
     {
       "id": "kelly-podcast",
@@ -90,10 +90,10 @@
       "kind": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFRmdj5PSPuTWRtqzqGpMLKg",
       "parser": "feed",
-      "ok": false,
-      "stale": true,
+      "ok": true,
+      "stale": false,
       "itemCount": 8,
-      "error": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFRmdj5PSPuTWRtqzqGpMLKg. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti"
+      "error": null
     },
     {
       "id": "jashinsky-podcast",
@@ -116,10 +116,10 @@
       "kind": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFq7OKQb6_1tbA73oSloIiZQ",
       "parser": "feed",
-      "ok": false,
-      "stale": true,
+      "ok": true,
+      "stale": false,
       "itemCount": 8,
-      "error": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFq7OKQb6_1tbA73oSloIiZQ. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti"
+      "error": null
     },
     {
       "id": "halperin-tonight",
@@ -187,29 +187,7 @@
       "error": null
     }
   ],
-  "errors": [
-    {
-      "feedId": "kelly-youtube",
-      "personName": "Megyn Kelly",
-      "source": "YouTube",
-      "message": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFzJXNzqz6VMHSNInQt_7q6w. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti",
-      "keptPrevious": true
-    },
-    {
-      "feedId": "jashinsky-youtube",
-      "personName": "Emily Jashinsky",
-      "source": "YouTube",
-      "message": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFRmdj5PSPuTWRtqzqGpMLKg. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti",
-      "keptPrevious": true
-    },
-    {
-      "feedId": "halperin-youtube",
-      "personName": "Mark Halperin",
-      "source": "YouTube",
-      "message": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFq7OKQb6_1tbA73oSloIiZQ. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti",
-      "keptPrevious": true
-    }
-  ],
+  "errors": [],
   "items": [
     {
       "id": "c04869f91b693766",
@@ -280,7 +258,7 @@
       "color": "#5eb8b0",
       "kind": "video",
       "source": "YouTube",
-      "title": "Tim Miller Takes Emily INSIDE The MAGA Takeover That Shocked His Powerful Friends",
+      "title": "What Tim Miller GOT WRONG About MAGA, the Rise of \"The Bulwark\" & His JD Vance Hot Take",
       "url": "https://www.youtube.com/watch?v=4I-8qNKpqYM",
       "audioUrl": null,
       "videoFile": null,
