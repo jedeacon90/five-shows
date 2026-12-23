@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T13:02:05.429751+00:00",
+  "generatedAt": "2026-12-23T18:56:36.788626+00:00",
   "people": [
     {
       "id": "fuentes",
@@ -189,6 +189,26 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "aa45d5e910150997",
+      "feedId": "fuentes-rumble",
+      "personId": "fuentes",
+      "personName": "Nick Fuentes",
+      "showName": "America First",
+      "color": "#e2b15a",
+      "kind": "video",
+      "source": "Rumble",
+      "title": "Vice President Vance BOOED at AmericaFest",
+      "url": "https://rumble.com/v7kend2-vice-president-vance-booed-at-americafest.html",
+      "audioUrl": null,
+      "videoFile": null,
+      "embedUrl": "https://rumble.com/embed/v7kend2/",
+      "thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/18/s8/1/g/3/x/r/g3xrB.OvCc-small-Vice-President-Vance-BOOED-..jpg",
+      "publishedAt": "2026-12-23T17:00:00+00:00",
+      "durationSeconds": 4749,
+      "summary": null,
+      "stale": false
+    },
     {
       "id": "c84d24d38573f091",
       "feedId": "fuentes-rumble",
@@ -1427,26 +1447,6 @@
       "publishedAt": "2026-12-09T21:30:00+00:00",
       "durationSeconds": 5174,
       "summary": "Emily Jashinsky reacts to the conservative backlash over JD Vance's comments about wealth inequality and affordability, including criticism from Ben Shapiro and Michael Knowles. Then Emily is joined by master sculptor Sabin Howard and his wife, author and filmmaker Traci Slatton Howard, to discuss their upcoming documentary, “HEROIC: SABIN HOWARD SCULPTS THE NATIONAL WWI MEMORIAL,” President Trump's plans to…",
-      "stale": false
-    },
-    {
-      "id": "abf33ad3a7a15941",
-      "feedId": "fuentes-rumble",
-      "personId": "fuentes",
-      "personName": "Nick Fuentes",
-      "showName": "America First",
-      "color": "#e2b15a",
-      "kind": "video",
-      "source": "Rumble",
-      "title": "Israel Loses Access to US Intelligence",
-      "url": "https://rumble.com/v7jn0ga-israel-loses-access-to-us-intelligence.html",
-      "audioUrl": null,
-      "videoFile": null,
-      "embedUrl": "https://rumble.com/embed/v7jn0ga/",
-      "thumbnail": "https://hugh.cdn.rumble.cloud/video/fww1/6e/s8/1/k/e/D/m/keDmB.OvCc.1-small-Israel-Loses-Access-to-US-I..jpg",
-      "publishedAt": "2026-12-09T17:03:25+00:00",
-      "durationSeconds": 1894,
-      "summary": null,
       "stale": false
     },
     {
