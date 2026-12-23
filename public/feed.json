@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T18:56:45.084217+00:00",
+  "generatedAt": "2026-12-23T01:07:58.185462+00:00",
   "people": [
     {
       "id": "fuentes",
@@ -189,6 +189,26 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "6185c924e918b414",
+      "feedId": "curry-keeper",
+      "personId": "curry",
+      "personName": "Adam Curry",
+      "showName": "No Agenda",
+      "color": "#e0914a",
+      "kind": "podcast",
+      "source": "Curry & The Keeper",
+      "title": "155: Hot Mic!",
+      "url": "https://fountain.fm/episode/LCNF6KgBlmN1oiDH8TtY",
+      "audioUrl": "https://feeds.fountain.fm/DjVscbSJe0mY5GP2xcKJ/items/mKQdkzIWGNQuukY5rPui/files/AUDIO---DEFAULT---be0e7e87-2aa8-410e-9f58-fffc555b8e9e.mp3",
+      "videoFile": null,
+      "embedUrl": null,
+      "thumbnail": "https://feeds.fountain.fm/DjVscbSJe0mY5GP2xcKJ/items/mKQdkzIWGNQuukY5rPui/files/COVER_ART---DEFAULT---dd2e83ea-42a6-4e8e-b7d6-6efbe00fe28f.jpg",
+      "publishedAt": "2026-12-22T23:24:10+00:00",
+      "durationSeconds": 3241,
+      "summary": "Hot mic! Pastor Jimmy asked Adam and Tina to film \"The Buzz,\" the church's new announcement segment, in one take, and now they want to take the act on the road. Adam remembers his own TV pilot called The Buzz (and the one fan it had: the Bowflex guy). Then the week: Adam cleaned his studio, cobwebs and all, and built Tina a new fulfillment center so the dining room is a dining room again. The first We Get To Do…",
+      "stale": false
+    },
     {
       "id": "c04869f91b693766",
       "feedId": "fuentes-rumble",
@@ -1487,26 +1507,6 @@
       "publishedAt": "2026-12-01T22:37:54+00:00",
       "durationSeconds": 3440,
       "summary": "Pop the cork! Back from Thanksgiving in New York, Adam and Tina tell how a friendly man at JFK talked them out of the taxi line and into his own car, then called Tina a racist on the way to Brooklyn. Phoebe goes to dog jail, Adam fluffs a nine-foot tree for an hour, the young people teach us new words (we are Chuds), and Adam gets Dagger-Mogged. Tina's God Shot came during Sunday worship. Vineyard Nation gave us…",
-      "stale": false
-    },
-    {
-      "id": "0b3d83eca2a35d15",
-      "feedId": "curry-keeper",
-      "personId": "curry",
-      "personName": "Adam Curry",
-      "showName": "No Agenda",
-      "color": "#e0914a",
-      "kind": "podcast",
-      "source": "Curry & The Keeper",
-      "title": "151: GTAdam",
-      "url": "https://fountain.fm/episode/cHiiIsRiYXCybquVYKVF",
-      "audioUrl": "https://feeds.fountain.fm/DjVscbSJe0mY5GP2xcKJ/items/gl4gNgoH6ZjvCin4OB34/files/AUDIO---DEFAULT---1855a8ad-6d04-471f-bbc0-ca8fd420c09d.mp3",
-      "videoFile": null,
-      "embedUrl": null,
-      "thumbnail": "https://feeds.fountain.fm/DjVscbSJe0mY5GP2xcKJ/items/gl4gNgoH6ZjvCin4OB34/files/COVER_ART---DEFAULT---e231db6d-a830-44ee-9023-2cf79e1eb899.jpg",
-      "publishedAt": "2026-11-24T23:03:22+00:00",
-      "durationSeconds": 3218,
-      "summary": "Pop the cork! Adam confesses to years of hoodie-related laundry trauma, the first Godcaster Summit ends with steaks, pumpkin pie and a dog nobody was allowed to look at, and Adam knocks a full glass of wine into the mixer live on the air (Baby Jesus was saved). Tina shares a God Shot about the prison ministry she could not talk herself out of, and in the Question of the Week we meet Grand Tango Adam, a.k.a.…",
       "stale": false
     },
     {
