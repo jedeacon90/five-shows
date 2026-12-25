@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T18:53:42.969664+00:00",
+  "generatedAt": "2026-12-25T01:06:34.691904+00:00",
   "people": [
     {
       "id": "fuentes",
@@ -190,6 +190,46 @@
   "errors": [],
   "items": [
     {
+      "id": "33f6d477d863048f",
+      "feedId": "kelly-youtube",
+      "personId": "kelly",
+      "personName": "Megyn Kelly",
+      "showName": "The Megyn Kelly Show",
+      "color": "#e07a8a",
+      "kind": "video",
+      "source": "YouTube",
+      "title": "A Missing Intern, a Congressman, and a Shocking Murder Mystery: The Chandra Levy Story",
+      "url": "https://www.youtube.com/watch?v=VVc4sb36KGU",
+      "audioUrl": null,
+      "videoFile": null,
+      "embedUrl": "https://www.youtube.com/embed/VVc4sb36KGU?playsinline=1",
+      "thumbnail": "https://i3.ytimg.com/vi/VVc4sb36KGU/hqdefault.jpg",
+      "publishedAt": "2026-12-24T20:00:10+00:00",
+      "durationSeconds": null,
+      "summary": "It's True Crime Christmas! Megyn Kelly brings you the full five episode Chandra Levy \"MK Confidential\" series, \"The Missing Intern and the Congressman.\" Birch Gold: Text MK to 989898 and get a FREE silver bar for every ten thousand dollars you buy in gold and silver Cardiff: Get same-day business funding up to $500,000 with a quick 3-minute application and no personal credit impact ($12B+ funded) ➡️…",
+      "stale": false
+    },
+    {
+      "id": "d3225932e03d2912",
+      "feedId": "curry-wgtdt",
+      "personId": "curry",
+      "personName": "Adam Curry",
+      "showName": "No Agenda",
+      "color": "#e0914a",
+      "kind": "podcast",
+      "source": "We Get To Do This",
+      "title": "Granny's Special Eggnog",
+      "url": "https://rss.com/podcasts/we-get-to-do-this/3465738",
+      "audioUrl": "https://content.rss.com/episodes/342741/3465738/we-get-to-do-this/2026_12_24_19_40_08_79d8ebc9-89f7-47fe-8e30-3741bb615761.mp3",
+      "videoFile": null,
+      "embedUrl": null,
+      "thumbnail": "https://media.rss.com/we-get-to-do-this/ep_cover_20261224_193855_bf6370cbb795965c989f1ec3b9cfaf27.png",
+      "publishedAt": "2026-12-24T19:42:59+00:00",
+      "durationSeconds": 5616,
+      "summary": "On this Christmas Eve Adam Curry and Pastor Jimmy Pruitt raise a glass of Granny's special eggnog, bring a revival report from campuses and prisons, open John 1 on Emmanuel, God with us, and tell two Christmas stories - one wish that did not come true and one accident that turned into the best Christmas ever. It's God, the world and other things on Episode 70 of \"We Get To Do This\"! THANK YOU TO OUR SUPPORTERS We…",
+      "stale": false
+    },
+    {
       "id": "03d2d5b9d8361bb0",
       "feedId": "kelly-podcast",
       "personId": "kelly",
@@ -267,26 +307,6 @@
       "publishedAt": "2026-12-22T23:24:10+00:00",
       "durationSeconds": 3241,
       "summary": "Hot mic! Pastor Jimmy asked Adam and Tina to film \"The Buzz,\" the church's new announcement segment, in one take, and now they want to take the act on the road. Adam remembers his own TV pilot called The Buzz (and the one fan it had: the Bowflex guy). Then the week: Adam cleaned his studio, cobwebs and all, and built Tina a new fulfillment center so the dining room is a dining room again. The first We Get To Do…",
-      "stale": false
-    },
-    {
-      "id": "33f6d477d863048f",
-      "feedId": "kelly-youtube",
-      "personId": "kelly",
-      "personName": "Megyn Kelly",
-      "showName": "The Megyn Kelly Show",
-      "color": "#e07a8a",
-      "kind": "video",
-      "source": "YouTube",
-      "title": "A Missing Intern, a Congressman, and a Shocking Murder Mystery: The Chandra Levy Story",
-      "url": "https://www.youtube.com/watch?v=VVc4sb36KGU",
-      "audioUrl": null,
-      "videoFile": null,
-      "embedUrl": "https://www.youtube.com/embed/VVc4sb36KGU?playsinline=1",
-      "thumbnail": "https://i3.ytimg.com/vi/VVc4sb36KGU/hqdefault.jpg",
-      "publishedAt": "2026-12-22T22:00:42+00:00",
-      "durationSeconds": null,
-      "summary": "It's True Crime Christmas! Megyn Kelly brings you the full five episode Chandra Levy \"MK Confidential\" series, \"The Missing Intern and the Congressman.\" Birch Gold: Text MK to 989898 and get a FREE silver bar for every ten thousand dollars you buy in gold and silver Cardiff: Get same-day business funding up to $500,000 with a quick 3-minute application and no personal credit impact ($12B+ funded) ➡️…",
       "stale": false
     },
     {
@@ -1467,26 +1487,6 @@
       "publishedAt": "2026-12-08T23:38:19+00:00",
       "durationSeconds": 4537,
       "summary": "Pop the cork! Adam pours a small glass of the house wine to get over the trauma of the Rodecaster spill (four dead buttons now). The Hearties report says goodbye to Abi-Jail, and Tina falls asleep during a Christmas movie. Then the big Fredericksburg weekend: Adam fluffs trees and goes for coffee, we watch the parade from a balcony, 18 young people are baptized in a horse trough, Tina learns how to make tamales…",
-      "stale": false
-    },
-    {
-      "id": "d1d94ba3b5a6e923",
-      "feedId": "curry-wgtdt",
-      "personId": "curry",
-      "personName": "Adam Curry",
-      "showName": "No Agenda",
-      "color": "#e0914a",
-      "kind": "podcast",
-      "source": "We Get To Do This",
-      "title": "Digital Nuclear Weapon",
-      "url": "https://rss.com/podcasts/we-get-to-do-this/3392840",
-      "audioUrl": "https://content.rss.com/episodes/342741/3392840/we-get-to-do-this/2026_12_07_18_39_39_fc243d00-85c1-48a9-9f06-8be030903e25.mp3",
-      "videoFile": null,
-      "embedUrl": null,
-      "thumbnail": "https://media.rss.com/we-get-to-do-this/ep_cover_20261207_184122_111138f97b2fc5435a277154b92b50f4.png",
-      "publishedAt": "2026-12-07T18:41:34+00:00",
-      "durationSeconds": 5592,
-      "summary": "Adam Curry and Pastor Jimmy Pruitt take apart the quantum encryption scare, share code like it's 1984 with a listener-built Community Connector prompt, and ask whether we should pray in our minds or out loud. It's God, the world and other things on Episode 65 of \"We Get To Do This\" Full shownotes at WGTDT.com We Get To Do This is supported entirely by you - no advertisers, no sponsors, no network. Thank you to…",
       "stale": false
     },
     {
