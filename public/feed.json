@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T18:51:56.798666+00:00",
+  "generatedAt": "2026-12-26T01:04:25.415836+00:00",
   "people": [
     {
       "id": "fuentes",
@@ -189,6 +189,26 @@
   ],
   "errors": [],
   "items": [
+    {
+      "id": "b62fe7c0c21a08f2",
+      "feedId": "jashinsky-podcast",
+      "personId": "jashinsky",
+      "personName": "Emily Jashinsky",
+      "showName": "After Party",
+      "color": "#5eb8b0",
+      "kind": "podcast",
+      "source": "After Party",
+      "title": "Emily’s Mount Rushmore of Christmas Movies, the Race for 2028 & When Your Job Conflicts With Your Values: Emily Answers YOUR Questions",
+      "url": "https://dts.podtrac.com/redirect.mp3/mgln.ai/e/101/pscrb.fm/rss/p/clrtpod.com/m/sxm.simplecastaudio.com/fa1a1770-8a7a-4974-9040-8a14324d4571/episodes/f16efafc-ad5e-47f3-9111-e93b3dec4411/audio/128/default.mp3?aid=rss_feed&awCollectionId=fa1a1770-8a7a-4974-9040-8a14324d4571&awEpisodeId=f16efafc-ad5e-47f3-9111-e93b3dec4411&feed=SBwa8H9v",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/mgln.ai/e/101/pscrb.fm/rss/p/clrtpod.com/m/sxm.simplecastaudio.com/fa1a1770-8a7a-4974-9040-8a14324d4571/episodes/f16efafc-ad5e-47f3-9111-e93b3dec4411/audio/128/default.mp3?aid=rss_feed&awCollectionId=fa1a1770-8a7a-4974-9040-8a14324d4571&awEpisodeId=f16efafc-ad5e-47f3-9111-e93b3dec4411&feed=SBwa8H9v",
+      "videoFile": null,
+      "embedUrl": null,
+      "thumbnail": "https://image.simplecastcdn.com/images/f123b78c-25c9-43f0-944c-3f7689ec35db/a93b151c-155a-49ad-b297-91a4f1c9446a/3000x3000/cropped_1790363332772.jpg?aid=rss_feed",
+      "publishedAt": "2026-12-25T21:30:00+00:00",
+      "durationSeconds": 2837,
+      "summary": "On this special Christmas Day edition of “After Party,” Emily Jashinsky addresses the possibility of an ad-free subscription option for “After Party” and explains the importance of maintaining a firewall between the editorial and business sides of journalism. She examines the political futures of Tulsi Gabbard, JD Vance, and Marco Rubio, the challenges facing current and former Trump administration officials…",
+      "stale": false
+    },
     {
       "id": "d3225932e03d2912",
       "feedId": "curry-wgtdt",
@@ -1447,26 +1467,6 @@
       "publishedAt": "2026-12-10T01:40:06+00:00",
       "durationSeconds": 12814,
       "summary": null,
-      "stale": false
-    },
-    {
-      "id": "ac89fae35161172f",
-      "feedId": "jashinsky-podcast",
-      "personId": "jashinsky",
-      "personName": "Emily Jashinsky",
-      "showName": "After Party",
-      "color": "#5eb8b0",
-      "kind": "podcast",
-      "source": "After Party",
-      "title": "The Right's JD Vance MELTDOWN, Hollywood vs. J.K. Rowling & America's “Michelangelo”",
-      "url": "https://dts.podtrac.com/redirect.mp3/mgln.ai/e/101/pscrb.fm/rss/p/clrtpod.com/m/sxm.simplecastaudio.com/fa1a1770-8a7a-4974-9040-8a14324d4571/episodes/8143b8cd-173b-4441-a5b0-05cdfb7d8dc0/audio/128/default.mp3?aid=rss_feed&awCollectionId=fa1a1770-8a7a-4974-9040-8a14324d4571&awEpisodeId=8143b8cd-173b-4441-a5b0-05cdfb7d8dc0&feed=SBwa8H9v",
-      "audioUrl": "https://dts.podtrac.com/redirect.mp3/mgln.ai/e/101/pscrb.fm/rss/p/clrtpod.com/m/sxm.simplecastaudio.com/fa1a1770-8a7a-4974-9040-8a14324d4571/episodes/8143b8cd-173b-4441-a5b0-05cdfb7d8dc0/audio/128/default.mp3?aid=rss_feed&awCollectionId=fa1a1770-8a7a-4974-9040-8a14324d4571&awEpisodeId=8143b8cd-173b-4441-a5b0-05cdfb7d8dc0&feed=SBwa8H9v",
-      "videoFile": null,
-      "embedUrl": null,
-      "thumbnail": "https://image.simplecastcdn.com/images/f123b78c-25c9-43f0-944c-3f7689ec35db/75e03d66-be24-4e65-b417-9891476d7482/3000x3000/ap_149_square.jpg?aid=rss_feed",
-      "publishedAt": "2026-12-09T21:30:00+00:00",
-      "durationSeconds": 5174,
-      "summary": "Emily Jashinsky reacts to the conservative backlash over JD Vance's comments about wealth inequality and affordability, including criticism from Ben Shapiro and Michael Knowles. Then Emily is joined by master sculptor Sabin Howard and his wife, author and filmmaker Traci Slatton Howard, to discuss their upcoming documentary, “HEROIC: SABIN HOWARD SCULPTS THE NATIONAL WWI MEMORIAL,” President Trump's plans to…",
       "stale": false
     },
     {
