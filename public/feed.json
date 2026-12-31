@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T14:24:18.385826+00:00",
+  "generatedAt": "2026-12-31T23:30:11.255954+00:00",
   "people": [
     {
       "id": "fuentes",
@@ -190,6 +190,26 @@
   "errors": [],
   "items": [
     {
+      "id": "3302b252cdb55256",
+      "feedId": "curry-wgtdt",
+      "personId": "curry",
+      "personName": "Adam Curry",
+      "showName": "No Agenda",
+      "color": "#e0914a",
+      "kind": "podcast",
+      "source": "We Get To Do This",
+      "title": "We Grew Up With This",
+      "url": "https://rss.com/podcasts/we-get-to-do-this/3491285",
+      "audioUrl": "https://content.rss.com/episodes/342741/3491285/we-get-to-do-this/2026_12_31_19_54_19_039815fe-3a99-4d79-a7f3-2a8f1654f6e9.mp3",
+      "videoFile": null,
+      "embedUrl": null,
+      "thumbnail": "https://media.rss.com/we-get-to-do-this/ep_cover_20261231_195218_26537b883573f548809e6bfd3fa8cbba.png",
+      "publishedAt": "2026-12-31T20:00:50+00:00",
+      "durationSeconds": 5536,
+      "summary": "On New Year's Eve Adam Curry and Pastor Jimmy Pruitt report Gen Z filling the pews, write the vision plain with Habakkuk, look at why Cuba's drones were a threat 90 miles from Florida, and remember how the movies taught us to live with machines. It’s God, the world and other things on Episode 73 of “We Get To Do This” THANK YOU TO OUR SUPPORTERS We Get To Do This is supported entirely by you - no advertisers, no…",
+      "stale": false
+    },
+    {
       "id": "bb56d029fdf17214",
       "feedId": "jashinsky-podcast",
       "personId": "jashinsky",
@@ -227,26 +247,6 @@
       "publishedAt": "2026-12-30T21:00:10+00:00",
       "durationSeconds": null,
       "summary": "Emily Jashinsky is joined by Naomi Klein, co-author of \"End Times Fascism: And the Fight for the Living World,\" for a fascinating conversation about the growing backlash against Silicon Valley on both the left and the right. They explore Peter Thiel's fascination with the Antichrist, the intersection of technology and religious prophecy, how Silicon Valley became so influential in the Trump administration, and…",
-      "stale": false
-    },
-    {
-      "id": "29c5451a325e10dc",
-      "feedId": "kelly-youtube",
-      "personId": "kelly",
-      "personName": "Megyn Kelly",
-      "showName": "The Megyn Kelly Show",
-      "color": "#e07a8a",
-      "kind": "video",
-      "source": "YouTube",
-      "title": "Terror and Torment: The \"Beltway Snipers\" Story",
-      "url": "https://www.youtube.com/watch?v=4-Mua2qGPeM",
-      "audioUrl": null,
-      "videoFile": null,
-      "embedUrl": "https://www.youtube.com/embed/4-Mua2qGPeM?playsinline=1",
-      "thumbnail": "https://i1.ytimg.com/vi/4-Mua2qGPeM/hqdefault.jpg",
-      "publishedAt": "2026-12-30T19:00:08+00:00",
-      "durationSeconds": null,
-      "summary": "Our look back at MK Confidential concludes today - Megyn Kelly brings you the full five episode series, \"The Beltway Snipers.\" Birch Gold: Text MK to 989898 and get a FREE silver bar for every ten thousand dollars you buy in gold and silver Cardiff: Get same-day business funding up to $500,000 with a quick 3-minute application and no personal credit impact ($12B+ funded) ➡️ https://cardiff.co/MK Lean: Discover…",
       "stale": false
     },
     {
@@ -367,6 +367,26 @@
       "publishedAt": "2026-12-28T19:00:08+00:00",
       "durationSeconds": null,
       "summary": "Our look back at MK Confidential continues today - Megyn Kelly brings you the full five episode series, \"Pathological: The Casey Anthony Story.\" Birch Gold: Text MK to 989898 and get a FREE silver bar for every ten thousand dollars you buy in gold and silver Cardiff: Get same-day business funding up to $500,000 with a quick 3-minute application and no personal credit impact ($12B+ funded) ➡️ https://cardiff.co/MK…",
+      "stale": false
+    },
+    {
+      "id": "01ab71ecf350a094",
+      "feedId": "kelly-youtube",
+      "personId": "kelly",
+      "personName": "Megyn Kelly",
+      "showName": "The Megyn Kelly Show",
+      "color": "#e07a8a",
+      "kind": "video",
+      "source": "YouTube",
+      "title": "Guthrie, Clancy, Robinson: Megyn Kelly Looks Back at the Best True Crime and Legal Coverage of 2026",
+      "url": "https://www.youtube.com/watch?v=YZFnbC46spU",
+      "audioUrl": null,
+      "videoFile": null,
+      "embedUrl": "https://www.youtube.com/embed/YZFnbC46spU?playsinline=1",
+      "thumbnail": "https://i2.ytimg.com/vi/YZFnbC46spU/hqdefault.jpg",
+      "publishedAt": "2026-12-28T17:11:00+00:00",
+      "durationSeconds": null,
+      "summary": "Megyn Kelly kicks of 2027 by looking back at The Megyn Kelly Show's coverage of some of the biggest true crime and legal stories of 2026 - including Nancy Guthrie, Tyler Robinson, Lindsay Clancy, Karmelo Anthony, and Russell Brand. Birch Gold: Text MK to 989898 and get a FREE silver bar for every ten thousand dollars you buy in gold and silver Cardiff: Get same-day business funding up to $500,000 with a quick…",
       "stale": false
     },
     {
@@ -1087,26 +1107,6 @@
       "publishedAt": "2026-12-17T21:00:23+00:00",
       "durationSeconds": null,
       "summary": "Emily Jashinsky breaks down an explosive “Daily Mail” report detailing a reported power struggle between former Director of National Intelligence Tulsi Gabbard and CIA Director John Ratcliffe, including allegations that the CIA spied on Gabbard's investigative team. Emily examines new on-the-record claims from Lieutenant Colonel Paul McNamara about the intelligence community's handling of the January 6 pipe bomb…",
-      "stale": false
-    },
-    {
-      "id": "0b3370fd83a276b0",
-      "feedId": "curry-wgtdt",
-      "personId": "curry",
-      "personName": "Adam Curry",
-      "showName": "No Agenda",
-      "color": "#e0914a",
-      "kind": "podcast",
-      "source": "We Get To Do This",
-      "title": "Breaking News, Broken Discernement",
-      "url": "https://rss.com/podcasts/we-get-to-do-this/3439594",
-      "audioUrl": "https://content.rss.com/episodes/342741/3439594/we-get-to-do-this/2026_12_17_19_42_47_eaeb9eea-da11-494d-9c60-84e940a75d97.mp3",
-      "videoFile": null,
-      "embedUrl": null,
-      "thumbnail": "https://media.rss.com/we-get-to-do-this/ep_cover_20261217_194023_927ed4bb40983fb544fddf255a8724ab.png",
-      "publishedAt": "2026-12-17T19:46:03+00:00",
-      "durationSeconds": 5975,
-      "summary": "When every screen runs the same story and the Christians pile on a lion voiced by Meryl Streep, Adam Curry and Pastor Jimmy Pruitt slow down, watch twenty world leaders go silent at the G20, and lead a first prayer for everyone who is Christ curious. It’s God, the world and other things on Episode 68 of “We Get To Do This” THANK YOU TO OUR SUPPORTERS We Get To Do This is supported entirely by you - no…",
       "stale": false
     },
     {
