@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T19:46:20.737577+00:00",
+  "generatedAt": "2027-01-02T05:59:14.883719+00:00",
   "people": [
     {
       "id": "fuentes",
@@ -64,10 +64,10 @@
       "kind": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFzJXNzqz6VMHSNInQt_7q6w",
       "parser": "feed",
-      "ok": true,
-      "stale": false,
+      "ok": false,
+      "stale": true,
       "itemCount": 8,
-      "error": null
+      "error": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFzJXNzqz6VMHSNInQt_7q6w. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti"
     },
     {
       "id": "kelly-podcast",
@@ -90,10 +90,10 @@
       "kind": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFRmdj5PSPuTWRtqzqGpMLKg",
       "parser": "feed",
-      "ok": true,
-      "stale": false,
+      "ok": false,
+      "stale": true,
       "itemCount": 8,
-      "error": null
+      "error": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFRmdj5PSPuTWRtqzqGpMLKg. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti"
     },
     {
       "id": "jashinsky-podcast",
@@ -116,10 +116,10 @@
       "kind": "video",
       "url": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULFq7OKQb6_1tbA73oSloIiZQ",
       "parser": "feed",
-      "ok": true,
-      "stale": false,
+      "ok": false,
+      "stale": true,
       "itemCount": 8,
-      "error": null
+      "error": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFq7OKQb6_1tbA73oSloIiZQ. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti"
     },
     {
       "id": "halperin-tonight",
@@ -187,8 +187,50 @@
       "error": null
     }
   ],
-  "errors": [],
+  "errors": [
+    {
+      "feedId": "kelly-youtube",
+      "personName": "Megyn Kelly",
+      "source": "YouTube",
+      "message": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFzJXNzqz6VMHSNInQt_7q6w. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti",
+      "keptPrevious": true
+    },
+    {
+      "feedId": "jashinsky-youtube",
+      "personName": "Emily Jashinsky",
+      "source": "YouTube",
+      "message": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFRmdj5PSPuTWRtqzqGpMLKg. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti",
+      "keptPrevious": true
+    },
+    {
+      "feedId": "halperin-youtube",
+      "personName": "Mark Halperin",
+      "source": "YouTube",
+      "message": "HTTP 503 from https://www.youtube.com/feeds/videos.xml?playlist_id=UULFq7OKQb6_1tbA73oSloIiZQ. <!DOCTYPE html> <html lang=en>   <meta charset=utf-8>   <meta name=viewport content=\"initial-scale=1, minimum-scale=1, width=device-width\">   <title>Error 503 (Server Error)!!1</ti",
+      "keptPrevious": true
+    }
+  ],
   "items": [
+    {
+      "id": "44ff24cc1cf3583f",
+      "feedId": "jashinsky-podcast",
+      "personId": "jashinsky",
+      "personName": "Emily Jashinsky",
+      "showName": "After Party",
+      "color": "#5eb8b0",
+      "kind": "podcast",
+      "source": "After Party",
+      "title": "Why Politicians STILL Get Away With Lying, the Rise of the Influencer Election & Fauci Derangement Syndrome: Emily Answers YOUR Questions",
+      "url": "https://dts.podtrac.com/redirect.mp3/mgln.ai/e/101/pscrb.fm/rss/p/clrtpod.com/m/sxm.simplecastaudio.com/fa1a1770-8a7a-4974-9040-8a14324d4571/episodes/378e7a49-fc9b-4547-bdc8-fa286223b739/audio/128/default.mp3?aid=rss_feed&awCollectionId=fa1a1770-8a7a-4974-9040-8a14324d4571&awEpisodeId=378e7a49-fc9b-4547-bdc8-fa286223b739&feed=SBwa8H9v",
+      "audioUrl": "https://dts.podtrac.com/redirect.mp3/mgln.ai/e/101/pscrb.fm/rss/p/clrtpod.com/m/sxm.simplecastaudio.com/fa1a1770-8a7a-4974-9040-8a14324d4571/episodes/378e7a49-fc9b-4547-bdc8-fa286223b739/audio/128/default.mp3?aid=rss_feed&awCollectionId=fa1a1770-8a7a-4974-9040-8a14324d4571&awEpisodeId=378e7a49-fc9b-4547-bdc8-fa286223b739&feed=SBwa8H9v",
+      "videoFile": null,
+      "embedUrl": null,
+      "thumbnail": "https://image.simplecastcdn.com/images/f123b78c-25c9-43f0-944c-3f7689ec35db/a93b151c-155a-49ad-b297-91a4f1c9446a/3000x3000/cropped_1790363332772.jpg?aid=rss_feed",
+      "publishedAt": "2027-01-01T21:30:00+00:00",
+      "durationSeconds": 3074,
+      "summary": "On this special New Year’s Day edition of “After Party,” Emily Jashinsky explores Christ-like figures in popular movies, why the live-action “Lilo & Stitch” moved her to tears, her love of “Dead Man Walking,” and her hot take on “The Lord of the Rings.” She revisits Nathan Fielder’s “You Can See Everything,” considers whether he deliberately left Easter eggs for viewers, explains why she prefers television to…",
+      "stale": false
+    },
     {
       "id": "01ab71ecf350a094",
       "feedId": "kelly-youtube",
@@ -1187,26 +1229,6 @@
       "publishedAt": "2026-12-17T01:41:00+00:00",
       "durationSeconds": 7019,
       "summary": "2WAY TONIGHT with Mark Halperin. Every weekday evening Mark and our special guests discuss President Trump's second term, Democrat realignment & the day’s political news. They also take live questions from our Zoom participants. Follow us: / 2waytvapp https://www.2Way.TV See Privacy Policy at https://art19.com/privacy and California Privacy Notice at https://art19.com/privacy#do-not-sell-my-info.",
-      "stale": false
-    },
-    {
-      "id": "1ff69008e232ebd2",
-      "feedId": "jashinsky-podcast",
-      "personId": "jashinsky",
-      "personName": "Emily Jashinsky",
-      "showName": "After Party",
-      "color": "#5eb8b0",
-      "kind": "podcast",
-      "source": "After Party",
-      "title": "Alex Pretti Murder Charges, Tulsi's Battle with the CIA & Why Did Terrence Howard Apologize?!",
-      "url": "https://dts.podtrac.com/redirect.mp3/mgln.ai/e/101/pscrb.fm/rss/p/clrtpod.com/m/sxm.simplecastaudio.com/fa1a1770-8a7a-4974-9040-8a14324d4571/episodes/a8d18d1c-8f60-491c-ab25-903d467548c9/audio/128/default.mp3?aid=rss_feed&awCollectionId=fa1a1770-8a7a-4974-9040-8a14324d4571&awEpisodeId=a8d18d1c-8f60-491c-ab25-903d467548c9&feed=SBwa8H9v",
-      "audioUrl": "https://dts.podtrac.com/redirect.mp3/mgln.ai/e/101/pscrb.fm/rss/p/clrtpod.com/m/sxm.simplecastaudio.com/fa1a1770-8a7a-4974-9040-8a14324d4571/episodes/a8d18d1c-8f60-491c-ab25-903d467548c9/audio/128/default.mp3?aid=rss_feed&awCollectionId=fa1a1770-8a7a-4974-9040-8a14324d4571&awEpisodeId=a8d18d1c-8f60-491c-ab25-903d467548c9&feed=SBwa8H9v",
-      "videoFile": null,
-      "embedUrl": null,
-      "thumbnail": "https://image.simplecastcdn.com/images/f123b78c-25c9-43f0-944c-3f7689ec35db/a93b151c-155a-49ad-b297-91a4f1c9446a/3000x3000/cropped_1790363332772.jpg?aid=rss_feed",
-      "publishedAt": "2026-12-16T23:35:00+00:00",
-      "durationSeconds": 3818,
-      "summary": "Emily Jashinsky breaks down the charging document in the case of Border Patrol agent Jesus Ochoa, who faces second-degree murder charges in the death of Alex Pretti, and explains why she believes the Trump administration's handling of the case undermined both Second Amendment rights and its broader immigration enforcement goals. Then Emily reacts to actor Terrence Howard walking back his comments about parental…",
       "stale": false
     },
     {
